@@ -1,0 +1,601 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CodeShala (कोडशाला) — Free Code Space &amp; Examples</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="f8d3dee6f591b8c9===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'background': '#F8FAFC',
+        'on-background': '#0B1C30',
+        'surface': '#FFFFFF',
+        'on-surface': '#0B1C30',
+        'surface-container': '#EAF1FF',
+        'on-surface-container': '#0B1C30',
+        'surface-variant': '#F2EFFF',
+        'on-surface-variant': '#38485D',
+        'primary': '#3730A3',
+        'on-primary': '#FFFFFF',
+        'primary-container': '#E2DFFF',
+        'on-primary-container': '#0F0069',
+        'saffron': '#F97316',
+        'on-saffron': '#341100',
+        'saffron-deep': '#C45600',
+        'on-saffron-deep': '#060606',
+        'saffron-container': '#FFEDE6',
+        'on-saffron-container': '#552100',
+        'emerald': '#10B981',
+        'on-emerald': '#002113',
+        'emerald-action': '#006C49',
+        'on-emerald-action': '#FFFFFF',
+        'emerald-container': '#BEFFDB',
+        'on-emerald-container': '#002113',
+        'ai-sky': '#EFF6FF',
+        'on-ai-sky': '#0B1C30',
+        'ai-sky-border': '#C3C0FF',
+        'outline': '#68788F',
+        'outline-variant': '#DCE3EC',
+        'error': '#BA1A1A',
+        'on-error': '#FFFFFF',
+        'error-container': '#FFDAD6',
+        'on-error-container': '#410002',
+        'code-surface': '#1B1A26',
+        'on-code-surface': '#F8FAFC',
+        'cyber-bg': '#0B0D17',
+        'on-cyber-bg': '#E2F1FF',
+        'cyber-surface': '#14182B',
+        'on-cyber-surface': '#E2F1FF',
+        'cyber-cyan': '#00E5FF',
+        'on-cyber-cyan': '#04161D',
+        'cyber-pink': '#FF2A85',
+        'on-cyber-pink': '#212121',
+        'cyber-yellow': '#FACC15',
+        'on-cyber-yellow': '#1A1200',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '10px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '24px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'display': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'headline': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'title': ['"Noto Sans Devanagari"', 'sans-serif'],
+        'body': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'label': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'code': ['"Geist Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.5px', fontWeight: '800' }],
+        'display-lg-mobile': ['28px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '800' }],
+        'headline-lg': ['24px', { lineHeight: '32px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'headline-md': ['20px', { lineHeight: '28px', letterSpacing: '-0.1px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '700' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '500' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '500' }],
+        'hindi-title': ['16px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '700' }],
+        'hindi-body': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '500' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '700' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'code-md': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'tap-feedback': '100ms',
+        'card-enter': '220ms',
+      },
+      transitionDelay: {
+        'tap-feedback': '0ms',
+        'card-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'tap-feedback': 'ease-out',
+        'card-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@500;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Geist+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-background text-on-background antialiased">
+  <div id="appShell" class="min-h-screen max-w-md mx-auto bg-background text-on-background flex flex-col pb-24">
+
+    <!-- Shared App Header -->
+    <header class="sticky top-0 z-20 bg-surface border-b border-outline-variant px-page-margin py-gutter-sm flex items-center justify-between gap-gutter-sm">
+      <div class="flex items-center gap-gutter-sm min-w-0">
+        <div class="w-10 h-10 rounded-md bg-primary text-on-primary flex items-center justify-center shrink-0">
+          <span class="material-symbols-outlined text-[22px]" aria-hidden="true" style="font-variation-settings: &#39;FILL&#39; 1;">terminal</span>
+        </div>
+        <div class="min-w-0">
+          <p data-design-text-token="title-md" class="font-headline text-title-md text-on-surface leading-tight">Free Code Space</p>
+          <p data-design-text-token="label-sm" class="font-title text-label-sm text-on-surface-variant">मुफ़्त अभ्यास • Sandbox</p>
+        </div>
+      </div>
+
+      <div class="flex items-center gap-gutter-xs shrink-0">
+        <span class="px-gutter-sm py-gutter-xs rounded-full bg-saffron-container text-on-saffron-container font-label text-label-sm inline-flex items-center gap-gutter-xs tabular-nums">
+          <span class="material-symbols-outlined text-[16px] text-saffron-deep" aria-hidden="true" style="font-variation-settings: &#39;FILL&#39; 1;">local_fire_department</span>
+          <span data-design-text-token="label-sm">7</span>
+        </span>
+        <span class="px-gutter-sm py-gutter-xs rounded-full bg-primary-container text-on-primary-container font-label text-label-sm inline-flex items-center gap-gutter-xs tabular-nums">
+          <span class="material-symbols-outlined text-[16px] text-primary" aria-hidden="true" style="font-variation-settings: &#39;FILL&#39; 1;">star</span>
+          <span id="headerXp" data-design-text-token="label-sm">340</span>
+        </span>
+        <button id="langToggleBtn" type="button" onclick="cycleLang()" class="min-h-[36px] px-gutter-sm py-gutter-xs rounded-full bg-surface text-primary border border-outline-variant font-label text-label-sm inline-flex items-center gap-gutter-xs hover:bg-surface-container">
+          <span id="langLabel" data-design-text-token="label-sm">EN + हिं</span>
+        </button>
+      </div>
+    </header>
+
+    <main class="flex-1 px-page-margin pt-gutter-md flex flex-col gap-gutter-md">
+
+      <!-- Free Python Sandbox Editor -->
+      <section aria-label="Free Python Code Sandbox" class="bg-code-surface text-on-code-surface rounded-lg overflow-hidden border border-outline">
+        <div class="px-gutter-md py-gutter-sm border-b border-outline/40 flex items-center justify-between gap-gutter-sm">
+          <span data-design-text-token="label-sm" class="font-code text-label-sm text-primary-container">sandbox.py</span>
+          <div class="flex items-center gap-gutter-sm">
+            <button id="copyBtn" type="button" onclick="copyEditorCode()" class="font-label text-label-sm text-primary-container hover:underline">Copy</button>
+            <button type="button" onclick="clearEditor()" class="font-label text-label-sm text-saffron hover:underline">Clear</button>
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-emerald">Python 3 • Free</span>
+          </div>
+        </div>
+
+        <div class="p-gutter-md">
+          <textarea id="freeCodeArea" rows="10" aria-label="Write any Python code" class="w-full bg-transparent border-0 p-0 font-code text-code-md text-on-code-surface focus:ring-0 resize-none"># Free Space: Write or tap an example below!
+a = 15
+b = 25
+print(&#34;Total =&#34;, a + b)
+print(&#34;Namaste CodeShala!&#34;)</textarea>
+        </div>
+
+        <!-- Quick Symbol Bar -->
+        <div class="bg-on-background px-gutter-sm py-gutter-sm border-t border-outline/40 flex items-center gap-gutter-xs overflow-x-auto">
+          <button type="button" onclick="insertCode(&#39;print(\" \")')" class="min-h-[36px] px-gutter-sm rounded-sm bg-primary-container text-on-primary-container font-code text-label-sm shrink-0">print()</button>
+          <button type="button" onclick="insertCode(&#39; = &#39;)" class="min-h-[36px] px-gutter-sm rounded-sm bg-surface text-on-surface font-code text-label-sm shrink-0">=</button>
+          <button type="button" onclick="insertCode(&#39; + &#39;)" class="min-h-[36px] px-gutter-sm rounded-sm bg-surface text-on-surface font-code text-label-sm shrink-0">+</button>
+          <button type="button" onclick="insertCode(&#39;if x &gt; 5:\n  &#39;)" class="min-h-[36px] px-gutter-sm rounded-sm bg-surface text-on-surface font-code text-label-sm shrink-0">if:</button>
+          <button type="button" onclick="insertCode(&#39;for i in range(5):\n  &#39;)" class="min-h-[36px] px-gutter-sm rounded-sm bg-surface text-on-surface font-code text-label-sm shrink-0">for</button>
+          <button type="button" onclick="insertCode(&#39;\" \"')" class="min-h-[36px] px-gutter-sm rounded-sm bg-surface text-on-surface font-code text-label-sm shrink-0">&#34; &#34;</button>
+        </div>
+      </section>
+
+      <!-- Big Green Run Button -->
+      <button type="button" onclick="runFreeCode()" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="w-full min-h-[48px] px-gutter-lg py-gutter-sm rounded-md bg-emerald-action text-on-emerald-action border-b-4 border-on-emerald font-label text-label-lg inline-flex items-center justify-center gap-gutter-sm transition-transform duration-tap-feedback ease-tap-feedback active:translate-y-0.5">
+        <span class="material-symbols-outlined text-[22px]" aria-hidden="true" style="font-variation-settings: &#39;FILL&#39; 1;">play_arrow</span>
+        <span data-design-text-token="label-lg">
+          <span class="lang-en">Run Code</span><span class="lang-sep"> / </span><span class="lang-hi font-title">चलाएं</span>
+        </span>
+      </button>
+
+      <!-- Mark Step Complete (+15 XP) -->
+      <button id="completeStepBtn" type="button" onclick="completeStep()" class="w-full min-h-[44px] px-gutter-md py-gutter-sm rounded-md bg-primary-container text-on-primary-container border border-outline-variant font-label text-label-lg inline-flex items-center justify-center gap-gutter-sm hover:bg-surface-container">
+        <span class="material-symbols-outlined text-[20px] text-primary" aria-hidden="true" style="font-variation-settings: &#39;FILL&#39; 1;">task_alt</span>
+        <span id="completeStepText" data-design-text-token="label-lg">Mark Step Complete (+15 XP)</span>
+      </button>
+
+      <!-- Output Console -->
+      <section aria-label="Output Console" class="bg-surface border border-outline-variant rounded-lg p-gutter-md flex flex-col gap-gutter-xs">
+        <div class="flex items-center justify-between">
+          <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-variant">Output Console • परिणाम</span>
+          <span id="runStatus" data-design-text-token="label-sm" class="px-gutter-sm py-0.5 rounded-full bg-emerald-container text-on-emerald-container font-label text-label-sm">Ready</span>
+        </div>
+        <pre id="consoleOut" class="font-code text-code-md text-on-surface whitespace-pre-wrap">Total = 40
+Namaste CodeShala!</pre>
+      </section>
+
+      <!-- Example Codes by Class 5-8 & Real-World Solutions -->
+      <section aria-label="Example Codes Library" class="flex flex-col gap-gutter-sm">
+        <div class="flex items-center justify-between gap-gutter-sm">
+          <h1 data-design-text-token="headline-md" class="font-headline text-headline-md text-on-background">
+            <span class="lang-en">Example Codes</span><span class="lang-sep"> • </span><span class="lang-hi font-title">उदाहरण कोड</span>
+          </h1>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm text-primary shrink-0 whitespace-nowrap">Tap to Load</span>
+        </div>
+
+        <!-- Search Examples -->
+        <div class="relative flex items-center">
+          <span class="material-symbols-outlined text-[20px] text-on-surface-variant absolute left-3" aria-hidden="true">search</span>
+          <input id="exampleSearch" type="search" oninput="applyExampleFilters()" placeholder="Search examples (e.g. bill, quiz, 10-line)..." aria-label="Search examples" class="w-full min-h-[44px] pl-10 pr-gutter-md py-gutter-xs rounded-md bg-surface text-on-surface border border-outline-variant font-body text-body-md focus:border-primary focus:ring-1 focus:ring-primary">
+        </div>
+
+        <!-- Class Filter Chips -->
+        <div class="flex items-center gap-gutter-xs overflow-x-auto pb-1">
+          <button type="button" onclick="filterExamples(&#39;all&#39;, this)" class="ex-chip min-h-[36px] px-gutter-md py-gutter-xs rounded-full bg-primary text-on-primary font-label text-label-sm shrink-0">All</button>
+          <button type="button" onclick="filterExamples(&#39;5&#39;, this)" class="ex-chip min-h-[36px] px-gutter-md py-gutter-xs rounded-full bg-surface text-on-surface border border-outline-variant font-label text-label-sm shrink-0">Class 5</button>
+          <button type="button" onclick="filterExamples(&#39;6&#39;, this)" class="ex-chip min-h-[36px] px-gutter-md py-gutter-xs rounded-full bg-surface text-on-surface border border-outline-variant font-label text-label-sm shrink-0">Class 6</button>
+          <button type="button" onclick="filterExamples(&#39;7&#39;, this)" class="ex-chip min-h-[36px] px-gutter-md py-gutter-xs rounded-full bg-surface text-on-surface border border-outline-variant font-label text-label-sm shrink-0">Class 7</button>
+          <button type="button" onclick="filterExamples(&#39;8&#39;, this)" class="ex-chip min-h-[36px] px-gutter-md py-gutter-xs rounded-full bg-surface text-on-surface border border-outline-variant font-label text-label-sm shrink-0">Class 8</button>
+        </div>
+
+        <div class="grid grid-cols-1 gap-gutter-sm">
+          <!-- Example 1: Simple Calculator -->
+          <button type="button" data-cls="5" onclick="loadExample(&#39;simple_calc&#39;)" class="ex-card text-left bg-surface border border-outline-variant rounded-lg p-gutter-md flex items-center justify-between gap-gutter-sm hover:bg-surface-container">
+            <div>
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-emerald-action">Class 5 • Free Example</span>
+              <p data-design-text-token="title-md" class="font-headline text-title-md text-on-surface">Simple Calculator / सरल कैलकुलेटर</p>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">Add, subtract, multiply two numbers</p>
+            </div>
+            <span class="material-symbols-outlined text-[22px] text-primary shrink-0" aria-hidden="true">calculate</span>
+          </button>
+
+          <!-- Example 2: Math Calculator -->
+          <button type="button" data-cls="6" onclick="loadExample(&#39;math_calc&#39;)" class="ex-card text-left bg-surface border border-outline-variant rounded-lg p-gutter-md flex items-center justify-between gap-gutter-sm hover:bg-surface-container">
+            <div>
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-emerald-action">Class 6 • Free Example</span>
+              <p data-design-text-token="title-md" class="font-headline text-title-md text-on-surface">Math Calculator / गणित कैलकुलेटर</p>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">Rectangle area, percentage &amp; square</p>
+            </div>
+            <span class="material-symbols-outlined text-[22px] text-primary shrink-0" aria-hidden="true">functions</span>
+          </button>
+
+          <!-- Example 3: Dairy Milk Bill (Real-world solution) -->
+          <button type="button" data-cls="5" onclick="loadExample(&#39;dairy_bill&#39;)" class="ex-card text-left bg-surface border border-outline-variant rounded-lg p-gutter-md flex items-center justify-between gap-gutter-sm hover:bg-surface-container">
+            <div>
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-primary">Class 5–6 • Real-World Solution</span>
+              <p data-design-text-token="title-md" class="font-headline text-title-md text-on-surface">Dairy Milk Bill / डेयरी बिल</p>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">Calculate daily milk cost for 30 days</p>
+            </div>
+            <span class="material-symbols-outlined text-[22px] text-primary shrink-0" aria-hidden="true">receipt_long</span>
+          </button>
+
+          <!-- Example 4: Mini Greeting Chatbot -->
+          <button type="button" data-cls="7" onclick="loadExample(&#39;chatbot&#39;)" class="ex-card text-left bg-surface border border-outline-variant rounded-lg p-gutter-md flex items-center justify-between gap-gutter-sm hover:bg-surface-container">
+            <div>
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-primary">Class 7–8 • Chatbot Starter</span>
+              <p data-design-text-token="title-md" class="font-headline text-title-md text-on-surface">Mini Chatbot / चैटबॉट कोड</p>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">Reply to student questions with if-elif</p>
+            </div>
+            <span class="material-symbols-outlined text-[22px] text-primary shrink-0" aria-hidden="true">smart_toy</span>
+          </button>
+
+          <!-- Example 5: Tic Tac Toe & Rock Paper Scissor Preview -->
+          <button type="button" data-cls="8" onclick="loadExample(&#39;rps&#39;)" class="ex-card text-left bg-surface border border-outline-variant rounded-lg p-gutter-md flex items-center justify-between gap-gutter-sm hover:bg-surface-container">
+            <div>
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-primary">Class 8 • Game Logic</span>
+              <p data-design-text-token="title-md" class="font-headline text-title-md text-on-surface">Rock Paper Scissor &amp; Tic Tac Toe</p>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">Starter logic • Full interactive pack in Projects</p>
+            </div>
+            <span class="material-symbols-outlined text-[22px] text-primary shrink-0" aria-hidden="true">sports_esports</span>
+          </button>
+
+          <!-- Example 6: 10-Line Pocket Money Tracker (Class 5) -->
+          <button type="button" data-cls="5" onclick="loadExample(&#39;pocket_money&#39;)" class="ex-card text-left bg-surface border border-outline-variant rounded-lg p-gutter-md flex items-center justify-between gap-gutter-sm hover:bg-surface-container">
+            <div>
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-emerald-action">Class 5 • 10-Line Code Example</span>
+              <p data-design-text-token="title-md" class="font-headline text-title-md text-on-surface">Pocket Money Tracker / जेब खर्च</p>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">10 lines: track allowance, snacks &amp; savings</p>
+            </div>
+            <span class="material-symbols-outlined text-[22px] text-primary shrink-0" aria-hidden="true">savings</span>
+          </button>
+
+          <!-- Example 7: 10-Line Marks & Grade Finder (Class 6) -->
+          <button type="button" data-cls="6" onclick="loadExample(&#39;school_grade&#39;)" class="ex-card text-left bg-surface border border-outline-variant rounded-lg p-gutter-md flex items-center justify-between gap-gutter-sm hover:bg-surface-container">
+            <div>
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-emerald-action">Class 6 • 10-Line Code Example</span>
+              <p data-design-text-token="title-md" class="font-headline text-title-md text-on-surface">Marks &amp; Grade Finder / अंक और ग्रेड</p>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">10 lines: average percentage &amp; A+/B grade</p>
+            </div>
+            <span class="material-symbols-outlined text-[22px] text-primary shrink-0" aria-hidden="true">grading</span>
+          </button>
+
+          <!-- Example 8: Table Generator (Class 6) -->
+          <button type="button" data-cls="6" onclick="loadExample(&#39;multiplication_table&#39;)" class="ex-card text-left bg-surface border border-outline-variant rounded-lg p-gutter-md flex items-center justify-between gap-gutter-sm hover:bg-surface-container">
+            <div>
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-primary">Class 6 • Loop Practice</span>
+              <p data-design-text-token="title-md" class="font-headline text-title-md text-on-surface">Table Generator / पहाड़ा प्रिंटर</p>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">Print any number table with a for loop</p>
+            </div>
+            <span class="material-symbols-outlined text-[22px] text-primary shrink-0" aria-hidden="true">grid_on</span>
+          </button>
+
+          <!-- Example 9: 10-Line Electricity Bill (Class 7) -->
+          <button type="button" data-cls="7" onclick="loadExample(&#39;electricity_bill&#39;)" class="ex-card text-left bg-surface border border-outline-variant rounded-lg p-gutter-md flex items-center justify-between gap-gutter-sm hover:bg-surface-container">
+            <div>
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-primary">Class 7 • 10-Line Real-World Code</span>
+              <p data-design-text-token="title-md" class="font-headline text-title-md text-on-surface">Home Electricity Bill / बिजली बिल</p>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">10 lines: slab-rate unit calculation</p>
+            </div>
+            <span class="material-symbols-outlined text-[22px] text-primary shrink-0" aria-hidden="true">electric_bolt</span>
+          </button>
+
+          <!-- Example 10: 10-Line GK Quiz Game (Class 8) -->
+          <button type="button" data-cls="8" onclick="loadExample(&#39;quiz_game&#39;)" class="ex-card text-left bg-surface border border-outline-variant rounded-lg p-gutter-md flex items-center justify-between gap-gutter-sm hover:bg-surface-container">
+            <div>
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-primary">Class 8 • 10-Line Code Example</span>
+              <p data-design-text-token="title-md" class="font-headline text-title-md text-on-surface">Mini GK Quiz Game / क्विज़ गेम</p>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">10 lines: check answers &amp; score points</p>
+            </div>
+            <span class="material-symbols-outlined text-[22px] text-primary shrink-0" aria-hidden="true">quiz</span>
+          </button>
+
+          <!-- Example 11: Step 6 Bus Ticket Counter -->
+          <button type="button" data-cls="6" onclick="loadExample(&#39;bus_ticket&#39;)" class="ex-card text-left bg-surface border border-outline-variant rounded-lg p-gutter-md flex items-center justify-between gap-gutter-sm hover:bg-surface-container">
+            <div>
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-saffron-container">Step 6 • Class 6 • 200-Step Game</span>
+              <p data-design-text-token="title-md" class="font-headline text-title-md text-on-surface">Bus Ticket Counter / बस टिकट</p>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">10 lines: adult &amp; student half-fare total</p>
+            </div>
+            <span class="material-symbols-outlined text-[22px] text-primary shrink-0" aria-hidden="true">directions_bus</span>
+          </button>
+
+          <!-- Example 12: Step 7 Weather Alert -->
+          <button type="button" data-cls="7" onclick="loadExample(&#39;weather_alert&#39;)" class="ex-card text-left bg-surface border border-outline-variant rounded-lg p-gutter-md flex items-center justify-between gap-gutter-sm hover:bg-surface-container">
+            <div>
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-saffron-container">Step 7 • Class 7 • 200-Step Game</span>
+              <p data-design-text-token="title-md" class="font-headline text-title-md text-on-surface">Weather Alert / मौसम अलर्ट</p>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">10 lines: heatwave &amp; rain safety check</p>
+            </div>
+            <span class="material-symbols-outlined text-[22px] text-primary shrink-0" aria-hidden="true">thunderstorm</span>
+          </button>
+
+          <!-- Example 13: Step 8 Farm Water Timer -->
+          <button type="button" data-cls="8" onclick="loadExample(&#39;farm_timer&#39;)" class="ex-card text-left bg-surface border border-outline-variant rounded-lg p-gutter-md flex items-center justify-between gap-gutter-sm hover:bg-surface-container">
+            <div>
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-saffron-container">Step 8 • Class 8 • 200-Step Game</span>
+              <p data-design-text-token="title-md" class="font-headline text-title-md text-on-surface">Farm Water Timer / सिंचाई टाइमर</p>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">10 lines: soil moisture &amp; pump timer</p>
+            </div>
+            <span class="material-symbols-outlined text-[22px] text-primary shrink-0" aria-hidden="true">water_drop</span>
+          </button>
+        </div>
+      </section>
+    </main>
+
+    <!-- Shared 5-Tab Bottom Navigation Bar -->
+    <nav aria-label="Primary Navigation" class="fixed bottom-0 left-0 right-0 max-w-md mx-auto z-30 bg-surface border-t border-outline-variant px-gutter-xs py-gutter-xs grid grid-cols-5 gap-gutter-xs">
+      <a href="../home-journey/HomeJourney.html" class="min-h-[52px] rounded-md text-on-surface-variant hover:bg-surface-container flex flex-col items-center justify-center gap-0.5 py-gutter-xs">
+        <span class="material-symbols-outlined text-[20px]" aria-hidden="true">school</span>
+        <span data-design-text-token="label-sm" class="font-label text-label-sm text-center leading-tight"><span class="block">Learn</span><span class="block font-title">सीखें</span></span>
+      </a>
+      <a href="../free-code-space/FreeCodeSpace.html" aria-current="page" class="min-h-[52px] rounded-md bg-primary-container text-on-primary-container flex flex-col items-center justify-center gap-0.5 py-gutter-xs">
+        <span class="material-symbols-outlined text-[20px]" aria-hidden="true" style="font-variation-settings: &#39;FILL&#39; 1;">code</span>
+        <span data-design-text-token="label-sm" class="font-label text-label-sm text-center leading-tight"><span class="block">Code</span><span class="block font-title">अभ्यास</span></span>
+      </a>
+      <a href="../arena/Arena.html" class="min-h-[52px] rounded-md text-on-surface-variant hover:bg-surface-container flex flex-col items-center justify-center gap-0.5 py-gutter-xs">
+        <span class="material-symbols-outlined text-[20px]" aria-hidden="true">emoji_events</span>
+        <span data-design-text-token="label-sm" class="font-label text-label-sm text-center leading-tight"><span class="block">Contest</span><span class="block font-title">रैंक</span></span>
+      </a>
+      <a href="../pro-projects/ProProjects.html" class="min-h-[52px] rounded-md text-on-surface-variant hover:bg-surface-container flex flex-col items-center justify-center gap-0.5 py-gutter-xs">
+        <span class="material-symbols-outlined text-[20px]" aria-hidden="true">stadia_controller</span>
+        <span data-design-text-token="label-sm" class="font-label text-label-sm text-center leading-tight"><span class="block">Projects</span><span class="block font-title">पैक</span></span>
+      </a>
+      <a href="../settings/Settings.html" class="min-h-[52px] rounded-md text-on-surface-variant hover:bg-surface-container flex flex-col items-center justify-center gap-0.5 py-gutter-xs">
+        <span class="material-symbols-outlined text-[20px]" aria-hidden="true">settings</span>
+        <span data-design-text-token="label-sm" class="font-label text-label-sm text-center leading-tight"><span class="block">Settings</span><span class="block font-title">सेटिंग</span></span>
+      </a>
+    </nav>
+  </div>
+
+  <script>
+    var examples = {
+      simple_calc: {
+        code: '# Simple Calculator (Class 5)\na = 24\nb = 6\nprint("Sum =", a + b)\nprint("Diff =", a - b)\nprint("Multiply =", a * b)',
+        out: 'Sum = 30\nDiff = 18\nMultiply = 144'
+      },
+      math_calc: {
+        code: '# Math Calculator (Class 6)\nlength = 12\nwidth = 8\narea = length * width\nprint("Area =", area, "sq cm")',
+        out: 'Area = 96 sq cm'
+      },
+      dairy_bill: {
+        code: '# Real-World Dairy Milk Bill\nliters_per_day = 2\nprice_per_liter = 55\ndays = 30\nprint("Monthly Bill = Rs", liters_per_day * price_per_liter * days)',
+        out: 'Monthly Bill = Rs 3300'
+      },
+      chatbot: {
+        code: '# Mini Bilingual Chatbot\nuser_msg = "hello"\nif user_msg == "hello":\n  print("Guru Bot: Namaste! Ask me any Python question.")',
+        out: 'Guru Bot: Namaste! Ask me any Python question.'
+      },
+      rps: {
+        code: '# Rock Paper Scissor Starter\np1 = "rock"\ncpu = "scissor"\nprint("Player:", p1, "vs CPU:", cpu)\nprint("Result: You Win!")',
+        out: 'Player: rock vs CPU: scissor\nResult: You Win!'
+      },
+      pocket_money: {
+        code: '# 10-Line Pocket Money Tracker (Class 5)\nallowance = 500\nsnacks = 120\nnotebook = 85\nbus_fare = 60\ntotal_spent = snacks + notebook + bus_fare\nsavings = allowance - total_spent\nprint("Allowance: Rs", allowance)\nprint("Total Spent: Rs", total_spent)\nprint("Savings Left: Rs", savings)',
+        out: 'Allowance: Rs 500\nTotal Spent: Rs 265\nSavings Left: Rs 235'
+      },
+      school_grade: {
+        code: '# 10-Line Marks & Grade Finder (Class 6)\nmath = 88\nscience = 92\nenglish = 84\npercent = (math + science + english) / 3\nif percent >= 85:\n  grade = "A+"\nelse:\n  grade = "B"\nprint("Percent:", round(percent, 1), "Grade:", grade)',
+        out: 'Percent: 88.0 Grade: A+'
+      },
+      multiplication_table: {
+        code: '# Table Generator (Class 6)\nnum = 7\nfor i in range(1, 6):\n  print(num, "x", i, "=", num * i)',
+        out: '7 x 1 = 7\n7 x 2 = 14\n7 x 3 = 21\n7 x 4 = 28\n7 x 5 = 35'
+      },
+      electricity_bill: {
+        code: '# 10-Line Home Electricity Bill (Class 7)\nunits = 145\nif units <= 100:\n  bill = units * 4\nelse:\n  bill = (100 * 4) + ((units - 100) * 6)\nmeter_charge = 50\ntotal_bill = bill + meter_charge\nprint("Units Used:", units)\nprint("Total Bill: Rs", total_bill)',
+        out: 'Units Used: 145\nTotal Bill: Rs 720'
+      },
+      quiz_game: {
+        code: '# 10-Line Mini GK Quiz Game (Class 8)\nscore = 0\nq1 = "Delhi"\nq2 = "Python"\nif q1 == "Delhi":\n  score += 10\nif q2 == "Python":\n  score += 10\nprint("Correct Answers: 2/2")\nprint("Final Quiz Score:", score)',
+        out: 'Correct Answers: 2/2\nFinal Quiz Score: 20'
+      },
+      bus_ticket: {
+        code: '# Step 6: Bus Ticket Counter (10 Lines)\nadults = 2\nstudents = 3\nadult_fare = 20\nstudent_fare = 10\ntotal = (adults * adult_fare) + (students * student_fare)\nprint("Adults:", adults, "| Students:", students)\nprint("Total Bus Fare: Rs", total)\nif total >= 50:\n  print("Free Route Map Included!")',
+        out: 'Adults: 2 | Students: 3\nTotal Bus Fare: Rs 70\nFree Route Map Included!'
+      },
+      weather_alert: {
+        code: '# Step 7: Weather Alert System (10 Lines)\ntemp_c = 41\nrain_mm = 15\nif temp_c >= 40:\n  print("Alert: Heatwave! Drink water.")\nelif rain_mm >= 10:\n  print("Alert: Heavy Rain! Carry umbrella.")\nelse:\n  print("Weather is pleasant today.")\nprint("Temp:", temp_c, "C | Rain:", rain_mm, "mm")',
+        out: 'Alert: Heatwave! Drink water.\nTemp: 41 C | Rain: 15 mm'
+      },
+      farm_timer: {
+        code: '# Step 8: Farm Water Timer (10 Lines)\nmoisture = 28\npump_mins = 0\nif moisture < 35:\n  pump_mins = 20\n  print("Soil dry! Starting pump...")\nelse:\n  print("Soil moist. Pump stays OFF.")\nprint("Moisture:", moisture, "%")\nprint("Pump Timer:", pump_mins, "mins")',
+        out: 'Soil dry! Starting pump...\nMoisture: 28 %\nPump Timer: 20 mins'
+      }
+    };
+
+    var lastLoadedKey = null;
+    var activeClassFilter = 'all';
+
+    function loadExample(key) {
+      lastLoadedKey = key;
+      document.getElementById('freeCodeArea').value = examples[key].code;
+      runFreeCode();
+      document.getElementById('freeCodeArea').scrollIntoView({ behavior: 'smooth', block: 'center' });
+    }
+
+    function copyEditorCode() {
+      var code = document.getElementById('freeCodeArea').value;
+      var btn = document.getElementById('copyBtn');
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(code).catch(function() {});
+      }
+      btn.textContent = 'Copied!';
+      setTimeout(function() { btn.textContent = 'Copy'; }, 1500);
+    }
+
+    function clearEditor() {
+      lastLoadedKey = null;
+      document.getElementById('freeCodeArea').value = 'print("Hello Python!")';
+      document.getElementById('consoleOut').textContent = 'Ready to run...';
+      document.getElementById('runStatus').textContent = 'Ready';
+    }
+
+    function insertCode(snippet) {
+      var area = document.getElementById('freeCodeArea');
+      area.value += (area.value.endsWith('\n') ? '' : '\n') + snippet;
+    }
+
+    function runFreeCode() {
+      var code = document.getElementById('freeCodeArea').value;
+      var status = document.getElementById('runStatus');
+      var outEl = document.getElementById('consoleOut');
+      if (lastLoadedKey && code.trim() === examples[lastLoadedKey].code.trim()) {
+        outEl.textContent = examples[lastLoadedKey].out;
+        status.textContent = 'Success';
+        return;
+      }
+      var lines = code.split('\n');
+      var outputs = [];
+      var vars = {};
+      var hint = null;
+      for (var i = 0; i < lines.length; i++) {
+        var t = lines[i].trim();
+        if (!t || t.startsWith('#')) continue;
+        if (/^prnt\s*\(/i.test(t) || /^pint\s*\(/i.test(t)) {
+          hint = 'Line ' + (i + 1) + ': Did you mean print(...)?\nहिंदी संकेत: शायद आप print(...) लिखना चाहते थे!';
+          break;
+        }
+        var dq = (t.match(/"/g) || []).length;
+        if (dq % 2 !== 0) {
+          hint = 'Line ' + (i + 1) + ': Missing closing quote (").\nहिंदी संकेत: आप (") बंद करना भूल गए हैं!';
+          break;
+        }
+        if (t.indexOf('(') !== -1 && t.indexOf(')') === -1) {
+          hint = 'Line ' + (i + 1) + ': Missing closing bracket ).\nहिंदी संकेत: ब्रैकेट ) बंद करना भूल गए हैं!';
+          break;
+        }
+        var assign = t.match(/^([a-zA-Z_]\w*)\s*=\s*(\d+)$/);
+        if (assign) { vars[assign[1]] = Number(assign[2]); continue; }
+        var pr = t.match(/^print\((.*)\)$/);
+        if (pr) {
+          var inner = pr[1].replace(/["']/g, '');
+          outputs.push(inner);
+        }
+      }
+      if (hint) {
+        outEl.textContent = hint;
+        status.textContent = 'Hint';
+        return;
+      }
+      outEl.textContent = outputs.length ? outputs.join('\n') : 'Code executed cleanly (0 errors).';
+      status.textContent = 'Success';
+    }
+
+    function applyExampleFilters() {
+      var q = (document.getElementById('exampleSearch').value || '').toLowerCase().trim();
+      document.querySelectorAll('.ex-card').forEach(function(card) {
+        var clsOk = (activeClassFilter === 'all' || card.getAttribute('data-cls') === activeClassFilter);
+        var textOk = (!q || card.textContent.toLowerCase().indexOf(q) !== -1);
+        card.hidden = !(clsOk && textOk);
+      });
+    }
+
+    function filterExamples(cls, btn) {
+      activeClassFilter = cls;
+      document.querySelectorAll('.ex-chip').forEach(function(c) {
+        c.classList.remove('bg-primary', 'text-on-primary');
+        c.classList.add('bg-surface', 'text-on-surface', 'border', 'border-outline-variant');
+      });
+      btn.classList.add('bg-primary', 'text-on-primary');
+      btn.classList.remove('bg-surface', 'text-on-surface', 'border', 'border-outline-variant');
+      applyExampleFilters();
+    }
+
+    var langModes = ['both', 'en', 'hi'];
+    var langNames = { both: 'EN + हिं', en: 'English', hi: 'हिंदी' };
+    var currentIdx = 0;
+    function applyLangMode(mode) {
+      document.getElementById('langLabel').textContent = langNames[mode];
+      document.querySelectorAll('.lang-en').forEach(function(el) { el.hidden = (mode === 'hi'); });
+      document.querySelectorAll('.lang-hi').forEach(function(el) { el.hidden = (mode === 'en'); });
+      document.querySelectorAll('.lang-sep').forEach(function(el) { el.hidden = (mode !== 'both'); });
+    }
+    function cycleLang() {
+      currentIdx = (currentIdx + 1) % langModes.length;
+      var mode = langModes[currentIdx];
+      applyLangMode(mode);
+      try { localStorage.setItem('codeshala_lang', mode); } catch (e) {}
+    }
+    function completeStep() {
+      var xp = 340;
+      var steps = 3;
+      try {
+        xp = parseInt(localStorage.getItem('codeshala_xp') || '340', 10) + 15;
+        steps = Math.min(200, parseInt(localStorage.getItem('codeshala_steps') || '3', 10) + 1);
+        localStorage.setItem('codeshala_xp', String(xp));
+        localStorage.setItem('codeshala_steps', String(steps));
+      } catch (e) {}
+      var xpEl = document.getElementById('headerXp');
+      if (xpEl) xpEl.textContent = String(xp);
+      var txt = document.getElementById('completeStepText');
+      if (txt) {
+        txt.textContent = 'Step ' + steps + '/200 Saved • +15 XP ✓';
+        setTimeout(function() { txt.textContent = 'Mark Step Complete (+15 XP)'; }, 2200);
+      }
+      document.getElementById('runStatus').textContent = '+15 XP';
+    }
+
+    try {
+      var savedXp = localStorage.getItem('codeshala_xp');
+      if (savedXp) {
+        var xpEl = document.getElementById('headerXp');
+        if (xpEl) xpEl.textContent = savedXp;
+      }
+      var savedLang = localStorage.getItem('codeshala_lang');
+      if (savedLang && langModes.indexOf(savedLang) !== -1) {
+        currentIdx = langModes.indexOf(savedLang);
+        applyLangMode(savedLang);
+      }
+      if (localStorage.getItem('codeshala_theme') === 'cyberpunk') {
+        var s = document.getElementById('appShell');
+        s.classList.remove('bg-background', 'text-on-background');
+        s.classList.add('bg-cyber-bg', 'text-on-cyber-bg');
+      }
+    } catch (e) {}
+  </script>
+
+
+</body></html>

@@ -1,0 +1,540 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CodeShala (कोडशाला) — Interactive Project Lab</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="f8d3dee6f591b8c9===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'background': '#F8FAFC',
+        'on-background': '#0B1C30',
+        'surface': '#FFFFFF',
+        'on-surface': '#0B1C30',
+        'surface-container': '#EAF1FF',
+        'on-surface-container': '#0B1C30',
+        'surface-variant': '#F2EFFF',
+        'on-surface-variant': '#38485D',
+        'primary': '#3730A3',
+        'on-primary': '#FFFFFF',
+        'primary-container': '#E2DFFF',
+        'on-primary-container': '#0F0069',
+        'saffron': '#F97316',
+        'on-saffron': '#341100',
+        'saffron-deep': '#C45600',
+        'on-saffron-deep': '#060606',
+        'saffron-container': '#FFEDE6',
+        'on-saffron-container': '#552100',
+        'emerald': '#10B981',
+        'on-emerald': '#002113',
+        'emerald-action': '#006C49',
+        'on-emerald-action': '#FFFFFF',
+        'emerald-container': '#BEFFDB',
+        'on-emerald-container': '#002113',
+        'ai-sky': '#EFF6FF',
+        'on-ai-sky': '#0B1C30',
+        'ai-sky-border': '#C3C0FF',
+        'outline': '#68788F',
+        'outline-variant': '#DCE3EC',
+        'error': '#BA1A1A',
+        'on-error': '#FFFFFF',
+        'error-container': '#FFDAD6',
+        'on-error-container': '#410002',
+        'code-surface': '#1B1A26',
+        'on-code-surface': '#F8FAFC',
+        'cyber-bg': '#0B0D17',
+        'on-cyber-bg': '#E2F1FF',
+        'cyber-surface': '#14182B',
+        'on-cyber-surface': '#E2F1FF',
+        'cyber-cyan': '#00E5FF',
+        'on-cyber-cyan': '#04161D',
+        'cyber-pink': '#FF2A85',
+        'on-cyber-pink': '#212121',
+        'cyber-yellow': '#FACC15',
+        'on-cyber-yellow': '#1A1200',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '10px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '24px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'display': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'headline': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'title': ['"Noto Sans Devanagari"', 'sans-serif'],
+        'body': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'label': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'code': ['"Geist Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.5px', fontWeight: '800' }],
+        'display-lg-mobile': ['28px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '800' }],
+        'headline-lg': ['24px', { lineHeight: '32px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'headline-md': ['20px', { lineHeight: '28px', letterSpacing: '-0.1px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '700' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '500' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '500' }],
+        'hindi-title': ['16px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '700' }],
+        'hindi-body': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '500' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '700' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'code-md': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'tap-feedback': '100ms',
+        'card-enter': '220ms',
+      },
+      transitionDelay: {
+        'tap-feedback': '0ms',
+        'card-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'tap-feedback': 'ease-out',
+        'card-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@500;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Geist+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-background text-on-background antialiased">
+  <div id="appShell" class="min-h-screen max-w-md mx-auto bg-background text-on-background flex flex-col pb-24">
+
+    <!-- Contextual Header -->
+    <header class="sticky top-0 z-20 bg-surface border-b border-outline-variant px-page-margin py-gutter-sm flex items-center justify-between gap-gutter-sm">
+      <div class="flex items-center gap-gutter-sm min-w-0">
+        <a href="../pro-projects/ProProjects.html" aria-label="Back to Projects" class="w-10 h-10 rounded-md bg-surface-container text-on-surface-container flex items-center justify-center shrink-0 hover:bg-primary-container">
+          <span class="material-symbols-outlined text-[22px]" aria-hidden="true">arrow_back</span>
+        </a>
+        <div class="min-w-0">
+          <p data-design-text-token="title-md" class="font-headline text-title-md text-on-surface leading-tight">Project Lab</p>
+          <p data-design-text-token="label-sm" class="font-title text-label-sm text-on-surface-variant">₹20 Pro Practice • लैब</p>
+        </div>
+      </div>
+
+      <button id="langToggleBtn" type="button" onclick="cycleLang()" class="min-h-[36px] px-gutter-sm py-gutter-xs rounded-full bg-surface text-primary border border-outline-variant font-label text-label-sm inline-flex items-center gap-gutter-xs shrink-0 hover:bg-surface-container">
+        <span id="langLabel" data-design-text-token="label-sm">EN + हिं</span>
+      </button>
+    </header>
+
+    <main class="flex-1 px-page-margin pt-gutter-md flex flex-col gap-gutter-md">
+
+      <!-- Project Switcher Chips -->
+      <section aria-label="Choose Pro Project" class="flex items-center gap-gutter-xs overflow-x-auto pb-1">
+        <button type="button" data-lab="ttt" onclick="selectLab(&#39;ttt&#39;, this)" class="lab-chip min-h-[36px] px-gutter-md py-gutter-xs rounded-full bg-primary text-on-primary font-label text-label-sm shrink-0">Tic Tac Toe</button>
+        <button type="button" data-lab="rps" onclick="selectLab(&#39;rps&#39;, this)" class="lab-chip min-h-[36px] px-gutter-md py-gutter-xs rounded-full bg-surface text-on-surface border border-outline-variant font-label text-label-sm shrink-0">Rock Paper</button>
+        <button type="button" data-lab="bot" onclick="selectLab(&#39;bot&#39;, this)" class="lab-chip min-h-[36px] px-gutter-md py-gutter-xs rounded-full bg-surface text-on-surface border border-outline-variant font-label text-label-sm shrink-0">Chatbot</button>
+        <button type="button" data-lab="face" onclick="selectLab(&#39;face&#39;, this)" class="lab-chip min-h-[36px] px-gutter-md py-gutter-xs rounded-full bg-surface text-on-surface border border-outline-variant font-label text-label-sm shrink-0">Face ID</button>
+        <button type="button" data-lab="emo" onclick="selectLab(&#39;emo&#39;, this)" class="lab-chip min-h-[36px] px-gutter-md py-gutter-xs rounded-full bg-surface text-on-surface border border-outline-variant font-label text-label-sm shrink-0">Emotion</button>
+      </section>
+
+      <!-- Live Interactive Stage -->
+      <section aria-label="Interactive Preview" class="bg-surface border border-outline-variant rounded-lg p-gutter-md flex flex-col gap-gutter-md">
+        <div class="flex items-center justify-between gap-gutter-sm">
+          <h1 id="labTitle" data-design-text-token="headline-md" class="font-headline text-headline-md text-on-surface">Tic Tac Toe</h1>
+          <span id="labLockBadge" data-design-text-token="label-sm" class="px-gutter-sm py-0.5 rounded-full bg-emerald-container text-on-emerald-container font-label text-label-sm shrink-0">Live Demo</span>
+        </div>
+
+        <!-- 1. Tic Tac Toe Panel -->
+        <div id="panel-ttt" class="lab-panel flex flex-col items-center gap-gutter-sm">
+          <div id="tttGrid" class="grid grid-cols-3 gap-gutter-xs w-48">
+            <button type="button" onclick="playTTT(0, this)" class="ttt-cell h-14 rounded-md bg-surface-container text-primary font-headline text-headline-lg border border-outline-variant">X</button>
+            <button type="button" onclick="playTTT(1, this)" class="ttt-cell h-14 rounded-md bg-surface-container text-primary font-headline text-headline-lg border border-outline-variant">O</button>
+            <button type="button" onclick="playTTT(2, this)" class="ttt-cell h-14 rounded-md bg-surface-container text-primary font-headline text-headline-lg border border-outline-variant"></button>
+            <button type="button" onclick="playTTT(3, this)" class="ttt-cell h-14 rounded-md bg-surface-container text-primary font-headline text-headline-lg border border-outline-variant"></button>
+            <button type="button" onclick="playTTT(4, this)" class="ttt-cell h-14 rounded-md bg-surface-container text-primary font-headline text-headline-lg border border-outline-variant">X</button>
+            <button type="button" onclick="playTTT(5, this)" class="ttt-cell h-14 rounded-md bg-surface-container text-primary font-headline text-headline-lg border border-outline-variant"></button>
+            <button type="button" onclick="playTTT(6, this)" class="ttt-cell h-14 rounded-md bg-surface-container text-primary font-headline text-headline-lg border border-outline-variant"></button>
+            <button type="button" onclick="playTTT(7, this)" class="ttt-cell h-14 rounded-md bg-surface-container text-primary font-headline text-headline-lg border border-outline-variant"></button>
+            <button type="button" onclick="playTTT(8, this)" class="ttt-cell h-14 rounded-md bg-surface-container text-primary font-headline text-headline-lg border border-outline-variant"></button>
+          </div>
+          <div class="flex items-center justify-between w-full">
+            <span id="tttStatus" data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-variant">Turn: X • Tap any box</span>
+            <button type="button" onclick="resetTTT()" class="font-label text-label-sm text-primary hover:underline">Reset</button>
+          </div>
+        </div>
+
+        <!-- 2. Rock Paper Scissor Panel -->
+        <div id="panel-rps" hidden class="lab-panel flex flex-col gap-gutter-sm">
+          <div class="grid grid-cols-3 gap-gutter-xs">
+            <button type="button" onclick="playRPS(&#39;Rock&#39;)" class="min-h-[44px] rounded-md bg-surface-container text-on-surface-container font-label text-label-lg border border-outline-variant">Rock</button>
+            <button type="button" onclick="playRPS(&#39;Paper&#39;)" class="min-h-[44px] rounded-md bg-surface-container text-on-surface-container font-label text-label-lg border border-outline-variant">Paper</button>
+            <button type="button" onclick="playRPS(&#39;Scissor&#39;)" class="min-h-[44px] rounded-md bg-surface-container text-on-surface-container font-label text-label-lg border border-outline-variant">Scissor</button>
+          </div>
+          <p id="rpsResult" data-design-text-token="body-md" class="font-body text-body-md text-on-surface bg-ai-sky border border-ai-sky-border rounded-md p-gutter-sm">Tap a move to play vs Python CPU!</p>
+        </div>
+
+        <!-- 3. AI Chatbot Panel -->
+        <div id="panel-bot" hidden class="lab-panel flex flex-col gap-gutter-sm">
+          <div id="botReply" class="bg-ai-sky border border-ai-sky-border rounded-md p-gutter-sm font-body text-body-md text-on-ai-sky">
+            Guru Bot: नमस्ते! Ask me &#34;loop&#34;, &#34;variable&#34;, or &#34;hello&#34;.
+          </div>
+          <div class="flex gap-gutter-xs">
+            <input id="botInput" type="text" placeholder="Type: loop" class="flex-1 min-h-[44px] px-gutter-md rounded-md bg-background text-on-background border border-outline-variant font-body text-body-md">
+            <button type="button" onclick="askBot()" class="min-h-[44px] px-gutter-md rounded-md bg-primary text-on-primary font-label text-label-lg">Send</button>
+          </div>
+        </div>
+
+        <!-- 4. Face Recogniser Panel -->
+        <div id="panel-face" hidden class="lab-panel flex flex-col items-center gap-gutter-sm bg-code-surface text-on-code-surface rounded-md p-gutter-md">
+          <div class="w-28 h-28 rounded-lg border-2 border-cyber-cyan flex items-center justify-center relative">
+            <span class="material-symbols-outlined text-[48px] text-cyber-cyan" aria-hidden="true">face</span>
+          </div>
+          <p data-design-text-token="code-md" class="font-code text-code-md text-cyber-cyan">Face Detected: Aarav (98.4%)</p>
+        </div>
+
+        <!-- 5. Emotion Checker Panel -->
+        <div id="panel-emo" hidden class="lab-panel flex flex-col gap-gutter-sm">
+          <div class="flex flex-wrap gap-gutter-xs">
+            <button type="button" onclick="checkEmo(&#39;I won the cricket match!&#39;)" class="min-h-[36px] px-gutter-sm rounded-full bg-emerald-container text-on-emerald-container font-label text-label-sm">Cricket Win</button>
+            <button type="button" onclick="checkEmo(&#39;I lost my notebook&#39;)" class="min-h-[36px] px-gutter-sm rounded-full bg-saffron-container text-on-saffron-container font-label text-label-sm">Lost Book</button>
+          </div>
+          <p id="emoOut" data-design-text-token="body-md" class="font-body text-body-md text-on-surface bg-ai-sky border border-ai-sky-border rounded-md p-gutter-sm">Emotion: Happy / खुश (Confidence 94%)</p>
+        </div>
+      </section>
+
+      <!-- Guided Python Code -->
+      <section aria-label="Guided Python Code" class="bg-code-surface text-on-code-surface rounded-lg overflow-hidden border border-outline">
+        <div class="px-gutter-md py-gutter-sm border-b border-outline/40 flex items-center justify-between">
+          <span id="labFile" data-design-text-token="label-sm" class="font-code text-label-sm text-primary-container">tic_tac_toe.py</span>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm text-emerald">Guided Code</span>
+        </div>
+        <pre id="labCode" class="p-gutter-md font-code text-code-md text-on-code-surface whitespace-pre-wrap">board = [&#34;X&#34;, &#34;O&#34;, &#34; &#34;, &#34; &#34;, &#34;X&#34;, &#34; &#34;, &#34; &#34;, &#34; &#34;, &#34; &#34;]
+print(&#34;Row 1:&#34;, board[0:3])
+print(&#34;Center:&#34;, board[4])</pre>
+      </section>
+
+      <a href="../free-code-space/FreeCodeSpace.html" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="w-full min-h-[48px] px-gutter-lg py-gutter-sm rounded-md bg-emerald-action text-on-emerald-action border-b-4 border-on-emerald font-label text-label-lg inline-flex items-center justify-center gap-gutter-sm">
+        <span class="material-symbols-outlined text-[20px]" aria-hidden="true">code</span>
+        <span data-design-text-token="label-lg">Edit in Free Code Space / अभ्यास करें</span>
+      </a>
+    </main>
+
+    <!-- Shared Bottom Navigation Bar -->
+    <nav aria-label="Primary Navigation" class="fixed bottom-0 left-0 right-0 max-w-md mx-auto z-30 bg-surface border-t border-outline-variant px-gutter-sm py-gutter-xs grid grid-cols-4 gap-gutter-xs">
+      <a href="../home-journey/HomeJourney.html" class="min-h-[52px] rounded-md text-on-surface-variant hover:bg-surface-container flex flex-col items-center justify-center gap-0.5 py-gutter-xs">
+        <span class="material-symbols-outlined text-[22px]" aria-hidden="true">school</span>
+        <span data-design-text-token="label-sm" class="font-label text-label-sm text-center leading-tight"><span class="block">Learn</span><span class="block font-title">सीखें</span></span>
+      </a>
+      <a href="../free-code-space/FreeCodeSpace.html" class="min-h-[52px] rounded-md text-on-surface-variant hover:bg-surface-container flex flex-col items-center justify-center gap-0.5 py-gutter-xs">
+        <span class="material-symbols-outlined text-[22px]" aria-hidden="true">code</span>
+        <span data-design-text-token="label-sm" class="font-label text-label-sm text-center leading-tight"><span class="block">Free Code</span><span class="block font-title">अभ्यास</span></span>
+      </a>
+      <a href="../pro-projects/ProProjects.html" aria-current="page" class="min-h-[52px] rounded-md bg-primary-container text-on-primary-container flex flex-col items-center justify-center gap-0.5 py-gutter-xs">
+        <span class="material-symbols-outlined text-[22px]" aria-hidden="true" style="font-variation-settings: &#39;FILL&#39; 1;">stadia_controller</span>
+        <span data-design-text-token="label-sm" class="font-label text-label-sm text-center leading-tight"><span class="block">Projects</span><span class="block font-title">प्रोजेक्ट्स</span></span>
+      </a>
+      <a href="../settings/Settings.html" class="min-h-[52px] rounded-md text-on-surface-variant hover:bg-surface-container flex flex-col items-center justify-center gap-0.5 py-gutter-xs">
+        <span class="material-symbols-outlined text-[22px]" aria-hidden="true">settings</span>
+        <span data-design-text-token="label-sm" class="font-label text-label-sm text-center leading-tight"><span class="block">Settings</span><span class="block font-title">सेटिंग्स</span></span>
+      </a>
+    </nav>
+  </div>
+
+  <script>
+    try {
+      if (localStorage.getItem('codeshala_theme') === 'cyberpunk') {
+        var s = document.getElementById('appShell');
+        s.classList.remove('bg-background', 'text-on-background');
+        s.classList.add('bg-cyber-bg', 'text-on-cyber-bg');
+      }
+    } catch (e) {}
+
+    var labMeta = {
+      ttt: {
+        title: 'Tic Tac Toe',
+        file: 'tic_tac_toe.py',
+        code: [
+          '# Tic Tac Toe (टिक टैक टो) — Full Game Logic',
+          'board = [" " for _ in range(9)]',
+          '',
+          'def print_board():',
+          '  for r in range(0, 9, 3):',
+          '    print(board[r], "|", board[r+1], "|", board[r+2])',
+          '    if r < 6:',
+          '      print("--+---+--")',
+          '',
+          'def check_winner(player):',
+          '  wins = [',
+          '    (0,1,2), (3,4,5), (6,7,8),',
+          '    (0,3,6), (1,4,7), (2,5,8),',
+          '    (0,4,8), (2,4,6)',
+          '  ]',
+          '  for a, b, c in wins:',
+          '    if board[a] == board[b] == board[c] == player:',
+          '      return True',
+          '  return False',
+          '',
+          'turn = "X"',
+          'for step in range(9):',
+          '  print_board()',
+          '  move = int(input(f"Player {turn} (0-8): "))',
+          '  if board[move] == " ":',
+          '    board[move] = turn',
+          '    if check_winner(turn):',
+          '      print(f"Player {turn} Wins! / जीत गए!")',
+          '      break',
+          '    turn = "O" if turn == "X" else "X"'
+        ].join('\n')
+      },
+      rps: {
+        title: 'Rock Paper Scissor',
+        file: 'rock_paper.py',
+        code: [
+          '# Rock Paper Scissor (पत्थर कागज कैंची) — Best of 5',
+          'import random',
+          '',
+          'choices = ["Rock", "Paper", "Scissor"]',
+          'player_score = 0',
+          'cpu_score = 0',
+          '',
+          'def decide_round(p, c):',
+          '  if p == c:',
+          '    return "draw"',
+          '  wins = {"Rock": "Scissor", "Paper": "Rock", "Scissor": "Paper"}',
+          '  return "player" if wins[p] == c else "cpu"',
+          '',
+          'for round_no in range(1, 6):',
+          '  player = input(f"Round {round_no} (Rock/Paper/Scissor): ")',
+          '  cpu = random.choice(choices)',
+          '  result = decide_round(player, cpu)',
+          '  if result == "player":',
+          '    player_score += 1',
+          '    print("You win this round! / आप जीते!")',
+          '  elif result == "cpu":',
+          '    cpu_score += 1',
+          '    print("CPU wins this round!")',
+          '  else:',
+          '    print("Round Draw!")',
+          '',
+          'print(f"Final Score -> You: {player_score}, CPU: {cpu_score}")'
+        ].join('\n')
+      },
+      bot: {
+        title: 'AI Chatbot',
+        file: 'chatbot.py',
+        code: [
+          '# Bilingual School Guru Chatbot (चैटबॉट)',
+          'faq = {',
+          '  "hello": "नमस्ते! Ask me about Python loops, variables, or math.",',
+          '  "loop": "A loop repeats tasks! Example: for i in range(5): print(i)",',
+          '  "variable": "A variable is a labeled box: milk = 5",',
+          '  "if": "if-else helps Python decide: if marks >= 33: print(\'Pass\')"',
+          '}',
+          '',
+          'def reply_to_student(question):',
+          '  q = question.lower().strip()',
+          '  for key, answer in faq.items():',
+          '    if key in q:',
+          '      return answer',
+          '  return "Great question! Try asking about loop, variable, or if."',
+          '',
+          'print("Guru Bot Ready! Type \'bye\' to exit.")',
+          'while True:',
+          '  user_text = input("You: ")',
+          '  if user_text.lower() == "bye":',
+          '    print("Guru Bot: अलविदा! Keep practicing!")',
+          '    break',
+          '  print("Guru Bot:", reply_to_student(user_text))'
+        ].join('\n')
+      },
+      face: {
+        title: 'Face Recogniser',
+        file: 'face_id.py',
+        code: [
+          '# Face Recogniser Logic (चेहरा पहचान)',
+          'known_students = {',
+          '  "Aarav": [120, 82, 200, 200],',
+          '  "Priya": [115, 78, 195, 195]',
+          '}',
+          '',
+          'def box_distance(b1, b2):',
+          '  total = 0',
+          '  for i in range(4):',
+          '    total += abs(b1[i] - b2[i])',
+          '  return total',
+          '',
+          'def recognise_face(camera_box):',
+          '  best_name = "Unknown"',
+          '  best_diff = 999',
+          '  for name, saved_box in known_students.items():',
+          '    diff = box_distance(camera_box, saved_box)',
+          '    if diff < best_diff:',
+          '      best_diff = diff',
+          '      best_name = name',
+          '  confidence = max(0, 100 - best_diff)',
+          '  return best_name, confidence',
+          '',
+          'detected = [121, 80, 201, 199]',
+          'student, score = recognise_face(detected)',
+          'print(f"Face Detected: {student} ({score}% match)")'
+        ].join('\n')
+      },
+      emo: {
+        title: 'Emotion Checker',
+        file: 'emotion.py',
+        code: [
+          '# Emotion Checker (भाव जांच) — Word Classifier',
+          'happy_words = ["won", "happy", "great", "fun", "khush", "smile"]',
+          'sad_words = ["lost", "sad", "cry", "upset", "udas", "tired"]',
+          '',
+          'def check_emotion(sentence):',
+          '  words = sentence.lower().split()',
+          '  happy_hits = 0',
+          '  sad_hits = 0',
+          '  for w in words:',
+          '    clean = w.strip("!.,?")',
+          '    if clean in happy_words:',
+          '      happy_hits += 1',
+          '    elif clean in sad_words:',
+          '      sad_hits += 1',
+          '  if happy_hits > sad_hits:',
+          '    return "Happy / खुश", 94',
+          '  if sad_hits > happy_hits:',
+          '    return "Sad / उदास", 89',
+          '  return "Neutral / सामान्य", 75',
+          '',
+          'sample = input("Enter sentence: ")',
+          'mood, conf = check_emotion(sample)',
+          'print(f"Emotion: {mood} (Confidence {conf}%)")'
+        ].join('\n')
+      }
+    };
+
+    function isPackUnlocked(key) {
+      try {
+        var list = JSON.parse(localStorage.getItem('codeshala_unlocked') || '[]');
+        return list.indexOf(key) !== -1;
+      } catch (e) {
+        return false;
+      }
+    }
+
+    function updateLabLockBadge(key) {
+      var badge = document.getElementById('labLockBadge');
+      if (!badge) return;
+      if (isPackUnlocked(key)) {
+        badge.textContent = 'Unlocked ✓';
+        badge.className = 'px-gutter-sm py-0.5 rounded-full bg-emerald-container text-on-emerald-container font-label text-label-sm shrink-0';
+      } else {
+        badge.textContent = '₹20 Pack';
+        badge.className = 'px-gutter-sm py-0.5 rounded-full bg-saffron-container text-on-saffron-container font-label text-label-sm shrink-0';
+      }
+    }
+
+    function selectLab(key, btn) {
+      if (!labMeta[key]) return;
+      document.querySelectorAll('.lab-chip').forEach(function(c) {
+        c.classList.remove('bg-primary', 'text-on-primary');
+        c.classList.add('bg-surface', 'text-on-surface', 'border', 'border-outline-variant');
+      });
+      if (btn) {
+        btn.classList.add('bg-primary', 'text-on-primary');
+        btn.classList.remove('bg-surface', 'text-on-surface', 'border', 'border-outline-variant');
+      }
+      document.querySelectorAll('.lab-panel').forEach(function(p) { p.hidden = true; });
+      document.getElementById('panel-' + key).hidden = false;
+      document.getElementById('labTitle').textContent = labMeta[key].title;
+      document.getElementById('labFile').textContent = labMeta[key].file;
+      document.getElementById('labCode').textContent = labMeta[key].code;
+      updateLabLockBadge(key);
+    }
+
+    var turn = 'X';
+    function playTTT(idx, btn) {
+      if (btn.textContent.trim() !== '') return;
+      btn.textContent = turn;
+      turn = (turn === 'X') ? 'O' : 'X';
+      document.getElementById('tttStatus').textContent = 'Turn: ' + turn + ' • Tap any box';
+    }
+    function resetTTT() {
+      document.querySelectorAll('.ttt-cell').forEach(function(c) { c.textContent = ''; });
+      turn = 'X';
+      document.getElementById('tttStatus').textContent = 'Turn: X • Tap any box';
+    }
+
+    function playRPS(move) {
+      var opts = ['Rock', 'Paper', 'Scissor'];
+      var cpu = opts[Math.floor(Math.random() * 3)];
+      var res = (move === cpu) ? 'Draw!' : ((move === 'Rock' && cpu === 'Scissor') || (move === 'Paper' && cpu === 'Rock') || (move === 'Scissor' && cpu === 'Paper')) ? 'You Win!' : 'CPU Wins!';
+      document.getElementById('rpsResult').textContent = 'You: ' + move + ' | CPU: ' + cpu + ' → ' + res;
+    }
+
+    function askBot() {
+      var val = (document.getElementById('botInput').value || '').toLowerCase();
+      var reply = val.includes('loop') ? 'Guru Bot: A loop repeats code—like counting 1 to 10!' : val.includes('var') ? 'Guru Bot: A variable is a labeled box storing a value.' : 'Guru Bot: नमस्ते! Keep coding in CodeShala!';
+      document.getElementById('botReply').textContent = reply;
+    }
+
+    function checkEmo(txt) {
+      var isHappy = txt.indexOf('won') !== -1;
+      document.getElementById('emoOut').textContent = isHappy ? 'Emotion: Happy / खुश (Confidence 94%)' : 'Emotion: Sad / उदास (Confidence 89%)';
+    }
+
+    var langModes = ['both', 'en', 'hi'];
+    var langNames = { both: 'EN + हिं', en: 'English', hi: 'हिंदी' };
+    var currentIdx = 0;
+    function applyLangMode(mode) {
+      document.getElementById('langLabel').textContent = langNames[mode];
+      document.querySelectorAll('.lang-en').forEach(function(el) { el.hidden = (mode === 'hi'); });
+      document.querySelectorAll('.lang-hi').forEach(function(el) { el.hidden = (mode === 'en'); });
+      document.querySelectorAll('.lang-sep').forEach(function(el) { el.hidden = (mode !== 'both'); });
+    }
+    function cycleLang() {
+      currentIdx = (currentIdx + 1) % langModes.length;
+      var mode = langModes[currentIdx];
+      applyLangMode(mode);
+      try { localStorage.setItem('codeshala_lang', mode); } catch (e) {}
+    }
+
+    try {
+      var savedLang = localStorage.getItem('codeshala_lang');
+      if (savedLang && langModes.indexOf(savedLang) !== -1) {
+        currentIdx = langModes.indexOf(savedLang);
+        applyLangMode(savedLang);
+      }
+      if (localStorage.getItem('codeshala_theme') === 'cyberpunk') {
+        var s = document.getElementById('appShell');
+        if (s) {
+          s.classList.remove('bg-background', 'text-on-background');
+          s.classList.add('bg-cyber-bg', 'text-on-cyber-bg');
+        }
+      }
+    } catch (e) {}
+
+    var initialLab = 'ttt';
+    try {
+      var params = new URLSearchParams(window.location.search);
+      var qLab = params.get('lab');
+      if (qLab && labMeta[qLab]) initialLab = qLab;
+    } catch (e) {}
+    var initialBtn = document.querySelector('.lab-chip[data-lab="' + initialLab + '"]');
+    selectLab(initialLab, initialBtn);
+  </script>
+
+
+</body></html>

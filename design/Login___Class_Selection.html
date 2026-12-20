@@ -1,0 +1,357 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CodeShala (कोडशाला) — Login / प्रवेश करें</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="f8d3dee6f591b8c9===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'background': '#F8FAFC',
+        'on-background': '#0B1C30',
+        'surface': '#FFFFFF',
+        'on-surface': '#0B1C30',
+        'surface-container': '#EAF1FF',
+        'on-surface-container': '#0B1C30',
+        'surface-variant': '#F2EFFF',
+        'on-surface-variant': '#38485D',
+        'primary': '#3730A3',
+        'on-primary': '#FFFFFF',
+        'primary-container': '#E2DFFF',
+        'on-primary-container': '#0F0069',
+        'saffron': '#F97316',
+        'on-saffron': '#341100',
+        'saffron-deep': '#C45600',
+        'on-saffron-deep': '#060606',
+        'saffron-container': '#FFEDE6',
+        'on-saffron-container': '#552100',
+        'emerald': '#10B981',
+        'on-emerald': '#002113',
+        'emerald-action': '#006C49',
+        'on-emerald-action': '#FFFFFF',
+        'emerald-container': '#BEFFDB',
+        'on-emerald-container': '#002113',
+        'ai-sky': '#EFF6FF',
+        'on-ai-sky': '#0B1C30',
+        'ai-sky-border': '#C3C0FF',
+        'outline': '#68788F',
+        'outline-variant': '#DCE3EC',
+        'error': '#BA1A1A',
+        'on-error': '#FFFFFF',
+        'error-container': '#FFDAD6',
+        'on-error-container': '#410002',
+        'code-surface': '#1B1A26',
+        'on-code-surface': '#F8FAFC',
+        'cyber-bg': '#0B0D17',
+        'on-cyber-bg': '#E2F1FF',
+        'cyber-surface': '#14182B',
+        'on-cyber-surface': '#E2F1FF',
+        'cyber-cyan': '#00E5FF',
+        'on-cyber-cyan': '#04161D',
+        'cyber-pink': '#FF2A85',
+        'on-cyber-pink': '#212121',
+        'cyber-yellow': '#FACC15',
+        'on-cyber-yellow': '#1A1200',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '10px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '24px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'display': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'headline': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'title': ['"Noto Sans Devanagari"', 'sans-serif'],
+        'body': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'label': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'code': ['"Geist Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.5px', fontWeight: '800' }],
+        'display-lg-mobile': ['28px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '800' }],
+        'headline-lg': ['24px', { lineHeight: '32px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'headline-md': ['20px', { lineHeight: '28px', letterSpacing: '-0.1px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '700' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '500' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '500' }],
+        'hindi-title': ['16px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '700' }],
+        'hindi-body': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '500' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '700' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'code-md': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'tap-feedback': '100ms',
+        'card-enter': '220ms',
+      },
+      transitionDelay: {
+        'tap-feedback': '0ms',
+        'card-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'tap-feedback': 'ease-out',
+        'card-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@500;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Geist+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-background text-on-background antialiased">
+  <div class="min-h-screen max-w-md mx-auto bg-background flex flex-col justify-between px-page-margin py-gutter-lg gap-gutter-lg">
+
+    <!-- Top Brand & Language Bar -->
+    <header class="flex items-center justify-between gap-gutter-sm">
+      <div class="flex items-center gap-gutter-sm">
+        <div class="w-11 h-11 rounded-md bg-primary text-on-primary flex items-center justify-center shrink-0">
+          <span class="material-symbols-outlined text-[24px]" aria-hidden="true" style="font-variation-settings: &#39;FILL&#39; 1;">terminal</span>
+        </div>
+        <div>
+          <p data-design-text-token="title-md" class="font-headline text-title-md text-on-background">CodeShala</p>
+          <p data-design-text-token="label-sm" class="font-title text-label-sm text-on-surface-variant">कोडशाला • Learn Python</p>
+        </div>
+      </div>
+
+      <button id="langToggleBtn" type="button" onclick="cycleLang()" class="min-h-[36px] px-gutter-sm py-gutter-xs rounded-full bg-surface text-primary border border-outline-variant font-label text-label-sm inline-flex items-center gap-gutter-xs hover:bg-surface-container">
+        <span id="langLabel" data-design-text-token="label-sm">EN + हिं</span>
+      </button>
+    </header>
+
+    <!-- Main Auth Card -->
+    <main class="flex-1 flex flex-col justify-center gap-gutter-lg">
+      <section class="flex flex-col gap-gutter-xs">
+        <span data-design-text-token="label-sm" class="inline-flex items-center gap-gutter-xs self-start px-gutter-sm py-gutter-xs rounded-full bg-saffron-container text-on-saffron-container font-label text-label-sm">
+          <span class="material-symbols-outlined text-[16px] text-saffron-deep" aria-hidden="true" style="font-variation-settings: &#39;FILL&#39; 1;">school</span>
+          <span class="lang-en">Class 5 to 8</span><span class="lang-sep"> • </span><span class="lang-hi font-title">कक्षा 5 से 8</span>
+        </span>
+        <h1 data-design-text-token="display-lg-mobile" class="font-display text-display-lg-mobile text-on-background text-balance">
+          <span class="lang-en">Welcome to CodeShala</span>
+          <span class="lang-hi block font-title text-headline-md text-primary mt-gutter-xs">कोडशाला में आपका स्वागत है</span>
+        </h1>
+        <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant text-pretty">
+          <span class="lang-en">Start coding with easy stories, 200-step games, and a free Python sandbox.</span>
+          <span class="lang-hi block font-title text-hindi-body text-on-surface-variant">आसान कहानियों, 200-स्टेप गेम्स और फ्री कोड स्पेस के साथ सीखें।</span>
+        </p>
+      </section>
+
+      <form class="bg-surface border border-outline-variant rounded-lg p-gutter-md flex flex-col gap-gutter-md">
+        <!-- Student Name -->
+        <label data-component-id="input-field-text" data-component-type="input-field" data-component-variant="text" class="flex flex-col gap-gutter-xs">
+          <span data-design-text-token="label-lg" class="font-label text-label-lg text-on-surface">
+            <span class="lang-en">Student Name</span><span class="lang-sep"> / </span><span class="lang-hi font-title">छात्र का नाम</span>
+          </span>
+          <input id="studentName" type="text" value="Aarav Sharma" placeholder="Enter your name" required class="min-h-[44px] px-gutter-md py-gutter-sm rounded-md bg-background text-on-background border border-outline-variant font-body text-body-md focus:border-primary focus:ring-1 focus:ring-primary">
+        </label>
+
+        <!-- Mobile Number (Required for OTP Sign Up) -->
+        <label data-component-id="input-field-icon" data-component-type="input-field" data-component-variant="with-icon" class="flex flex-col gap-gutter-xs">
+          <span data-design-text-token="label-lg" class="font-label text-label-lg text-on-surface">
+            <span class="lang-en">Phone Number (OTP Required)</span><span class="lang-sep"> / </span><span class="lang-hi font-title">फ़ोन नंबर</span>
+          </span>
+          <div class="relative flex items-center">
+            <span class="material-symbols-outlined text-[20px] text-on-surface-variant absolute left-3" aria-hidden="true">smartphone</span>
+            <input id="studentPhone" type="tel" value="+91 98765 43210" inputmode="numeric" placeholder="+91 98765 43210" required class="w-full min-h-[44px] pl-10 pr-gutter-md py-gutter-sm rounded-md bg-background text-on-background border border-outline-variant font-body text-body-md focus:border-primary focus:ring-1 focus:ring-primary">
+          </div>
+        </label>
+
+        <!-- Class 5, 6, 7, 8 Selector -->
+        <div class="flex flex-col gap-gutter-xs">
+          <span data-design-text-token="label-lg" class="font-label text-label-lg text-on-surface">
+            <span class="lang-en">Select Your Class</span><span class="lang-sep"> / </span><span class="lang-hi font-title">अपनी कक्षा चुनें</span>
+          </span>
+          <div class="grid grid-cols-4 gap-gutter-xs" role="radiogroup" aria-label="Select Class">
+            <button type="button" onclick="selectClass(&#39;5&#39;, this)" data-class="5" class="class-btn min-h-[44px] rounded-md bg-surface-container text-on-surface-container border border-outline-variant font-label text-label-lg">5th</button>
+            <button type="button" onclick="selectClass(&#39;6&#39;, this)" data-class="6" class="class-btn min-h-[44px] rounded-md bg-primary text-on-primary border border-primary font-label text-label-lg">6th</button>
+            <button type="button" onclick="selectClass(&#39;7&#39;, this)" data-class="7" class="class-btn min-h-[44px] rounded-md bg-surface-container text-on-surface-container border border-outline-variant font-label text-label-lg">7th</button>
+            <button type="button" onclick="selectClass(&#39;8&#39;, this)" data-class="8" class="class-btn min-h-[44px] rounded-md bg-surface-container text-on-surface-container border border-outline-variant font-label text-label-lg">8th</button>
+          </div>
+        </div>
+
+        <!-- Step 1: Send Automated OTP Button -->
+        <button id="sendOtpBtn" type="button" onclick="sendAutoOtp()" class="w-full min-h-[48px] px-gutter-lg py-gutter-sm rounded-md bg-primary text-on-primary border-b-4 border-on-primary-container font-label text-label-lg inline-flex items-center justify-center gap-gutter-sm">
+          <span class="material-symbols-outlined text-[20px]" aria-hidden="true">sms</span>
+          <span data-design-text-token="label-lg">
+            <span class="lang-en">Send Automated OTP</span><span class="lang-sep"> / </span><span class="lang-hi font-title">OTP भेजें</span>
+          </span>
+        </button>
+
+        <!-- Step 2: Automated SMS Banner & OTP Verification Box -->
+        <div id="otpSection" hidden class="bg-ai-sky border border-ai-sky-border rounded-md p-gutter-md flex flex-col gap-gutter-sm">
+          <div class="flex items-center justify-between gap-gutter-sm">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-primary inline-flex items-center gap-1">
+              <span class="material-symbols-outlined text-[16px]" aria-hidden="true" style="font-variation-settings: &#39;FILL&#39; 1;">mark_chat_read</span>
+              <span>Auto-SMS Sent!</span>
+            </span>
+            <span id="otpResendTimer" data-design-text-token="label-sm" class="font-code text-label-sm text-on-surface-variant tabular-nums">30s</span>
+          </div>
+          <p id="autoSmsPreview" data-design-text-token="body-md" class="font-body text-body-md text-on-ai-sky">
+            CodeShala SMS: Your OTP is <strong id="generatedOtpDisplay" class="font-code text-primary">4829</strong>
+          </p>
+          <div class="flex items-center gap-gutter-xs">
+            <input id="otpInput" type="text" inputmode="numeric" maxlength="4" oninput="checkOtpInput()" placeholder="4-digit OTP" aria-label="Enter 4-digit OTP" class="flex-1 min-h-[44px] px-gutter-md py-gutter-xs rounded-md bg-surface text-on-surface border border-outline-variant font-code text-code-md tracking-widest focus:border-primary focus:ring-1 focus:ring-primary">
+            <button type="button" onclick="autoFillOtp()" class="min-h-[44px] px-gutter-sm rounded-md bg-surface-container text-on-surface-container font-label text-label-sm shrink-0">Auto-Fill</button>
+          </div>
+          <p id="otpErrorMsg" hidden data-design-text-token="label-sm" class="font-label text-label-sm text-error">Invalid OTP. Please enter the 4-digit code sent to your phone.</p>
+        </div>
+
+        <!-- Step 3: Gated Enter App CTA (Only enabled after OTP verified) -->
+        <a id="enterAppLink" hidden href="../home-journey/HomeJourney.html" onclick="saveLoginState()" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="w-full min-h-[48px] px-gutter-lg py-gutter-sm rounded-md bg-emerald-action text-on-emerald-action border-b-4 border-on-emerald font-label text-label-lg inline-flex items-center justify-center gap-gutter-sm transition-transform duration-tap-feedback ease-tap-feedback active:translate-y-0.5">
+          <span class="material-symbols-outlined text-[20px]" aria-hidden="true" style="font-variation-settings: &#39;FILL&#39; 1;">verified_user</span>
+          <span data-design-text-token="label-lg">
+            <span class="lang-en">OTP Verified • Enter App</span><span class="lang-sep"> / </span><span class="lang-hi font-title">प्रवेश करें</span>
+          </span>
+        </a>
+      </form>
+    </main>
+
+    <!-- Trust / Value Footer -->
+    <footer class="bg-ai-sky border border-ai-sky-border rounded-lg p-gutter-md flex items-center gap-gutter-sm">
+      <span class="material-symbols-outlined text-[22px] text-primary shrink-0" aria-hidden="true" style="font-variation-settings: &#39;FILL&#39; 1;">verified_user</span>
+      <p data-design-text-token="label-sm" class="font-label text-label-sm text-on-ai-sky">
+        Phone + Automated OTP verification is required to join daily contests &amp; save progress.
+      </p>
+    </footer>
+  </div>
+
+  <script>
+    var selectedClass = '6';
+    var currentOtp = '';
+    var otpCountdown = null;
+    var langModes = ['both', 'en', 'hi'];
+    var langNames = { both: 'EN + हिं', en: 'English', hi: 'हिंदी' };
+    var currentIdx = 0;
+
+    function applyLangMode(mode) {
+      document.getElementById('langLabel').textContent = langNames[mode];
+      document.querySelectorAll('.lang-en').forEach(function(el) { el.hidden = (mode === 'hi'); });
+      document.querySelectorAll('.lang-hi').forEach(function(el) { el.hidden = (mode === 'en'); });
+      document.querySelectorAll('.lang-sep').forEach(function(el) { el.hidden = (mode !== 'both'); });
+    }
+
+    function cycleLang() {
+      currentIdx = (currentIdx + 1) % langModes.length;
+      var mode = langModes[currentIdx];
+      applyLangMode(mode);
+      try { localStorage.setItem('codeshala_lang', mode); } catch (e) {}
+    }
+
+    function selectClass(cls, btn) {
+      selectedClass = cls;
+      document.querySelectorAll('.class-btn').forEach(function(b) {
+        b.classList.remove('bg-primary', 'text-on-primary', 'border-primary');
+        b.classList.add('bg-surface-container', 'text-on-surface-container', 'border-outline-variant');
+      });
+      btn.classList.remove('bg-surface-container', 'text-on-surface-container', 'border-outline-variant');
+      btn.classList.add('bg-primary', 'text-on-primary', 'border-primary');
+    }
+
+    function sendAutoOtp() {
+      var phone = document.getElementById('studentPhone').value.replace(/\D/g, '');
+      if (phone.length < 10) {
+        document.getElementById('studentPhone').focus();
+        return;
+      }
+      currentOtp = String(Math.floor(1000 + Math.random() * 9000));
+      document.getElementById('generatedOtpDisplay').textContent = currentOtp;
+      document.getElementById('otpSection').hidden = false;
+      document.getElementById('otpInput').value = '';
+      document.getElementById('otpErrorMsg').hidden = true;
+      document.getElementById('enterAppLink').hidden = true;
+      document.getElementById('sendOtpBtn').textContent = 'Resend OTP';
+
+      var sec = 30;
+      if (otpCountdown) clearInterval(otpCountdown);
+      document.getElementById('otpResendTimer').textContent = sec + 's';
+      otpCountdown = setInterval(function() {
+        sec--;
+        if (sec <= 0) {
+          clearInterval(otpCountdown);
+          document.getElementById('otpResendTimer').textContent = 'Ready';
+        } else {
+          document.getElementById('otpResendTimer').textContent = sec + 's';
+        }
+      }, 1000);
+    }
+
+    function autoFillOtp() {
+      if (!currentOtp) return;
+      document.getElementById('otpInput').value = currentOtp;
+      checkOtpInput();
+    }
+
+    function checkOtpInput() {
+      var val = document.getElementById('otpInput').value.trim();
+      var err = document.getElementById('otpErrorMsg');
+      var link = document.getElementById('enterAppLink');
+      if (val.length === 4) {
+        if (val === currentOtp) {
+          err.hidden = true;
+          link.hidden = false;
+        } else {
+          err.hidden = false;
+          link.hidden = true;
+        }
+      } else {
+        err.hidden = true;
+        link.hidden = true;
+      }
+    }
+
+    function saveLoginState() {
+      try {
+        localStorage.setItem('codeshala_student', document.getElementById('studentName').value.trim() || 'Aarav');
+        localStorage.setItem('codeshala_phone', document.getElementById('studentPhone').value.trim());
+        localStorage.setItem('codeshala_class', selectedClass);
+        localStorage.setItem('codeshala_verified', 'true');
+      } catch (err) {}
+    }
+
+    try {
+      var savedLang = localStorage.getItem('codeshala_lang');
+      if (savedLang && langModes.indexOf(savedLang) !== -1) {
+        currentIdx = langModes.indexOf(savedLang);
+        applyLangMode(savedLang);
+      }
+      var savedName = localStorage.getItem('codeshala_student');
+      if (savedName) document.getElementById('studentName').value = savedName;
+      var savedCls = localStorage.getItem('codeshala_class');
+      if (savedCls) {
+        var btn = document.querySelector('.class-btn[data-class="' + savedCls + '"]');
+        if (btn) selectClass(savedCls, btn);
+      }
+      if (localStorage.getItem('codeshala_theme') === 'cyberpunk') {
+        var s = document.getElementById('appShell');
+        if (s) {
+          s.classList.remove('bg-background', 'text-on-background');
+          s.classList.add('bg-cyber-bg', 'text-on-cyber-bg');
+        }
+      }
+    } catch (e) {}
+  </script>
+
+
+</body></html>

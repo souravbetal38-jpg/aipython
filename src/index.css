@@ -1,0 +1,189 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.theme-cyberpunk, .theme-cyberpunk *));
+
+:root {
+  --cs-bg: #F8FAFC;
+  --cs-on-bg: #0B1C30;
+  --cs-surface: #FFFFFF;
+  --cs-on-surface: #0B1C30;
+  --cs-surface-container: #EAF1FF;
+  --cs-on-surface-container: #0B1C30;
+  --cs-surface-variant: #F2EFFF;
+  --cs-on-surface-variant: #38485D;
+  --cs-primary: #3730A3;
+  --cs-on-primary: #FFFFFF;
+  --cs-primary-container: #E2DFFF;
+  --cs-on-primary-container: #0F0069;
+  --cs-saffron: #F97316;
+  --cs-on-saffron: #341100;
+  --cs-saffron-deep: #C45600;
+  --cs-saffron-container: #FFEDE6;
+  --cs-on-saffron-container: #552100;
+  --cs-emerald: #10B981;
+  --cs-on-emerald: #002113;
+  --cs-emerald-action: #006C49;
+  --cs-on-emerald-action: #FFFFFF;
+  --cs-emerald-container: #BEFFDB;
+  --cs-on-emerald-container: #002113;
+  --cs-ai-sky: #EFF6FF;
+  --cs-on-ai-sky: #0B1C30;
+  --cs-ai-sky-border: #C3C0FF;
+  --cs-outline: #68788F;
+  --cs-outline-variant: #DCE3EC;
+  --cs-error: #BA1A1A;
+  --cs-on-error: #FFFFFF;
+  --cs-error-container: #FFDAD6;
+  --cs-on-error-container: #410002;
+  --cs-code-surface: #1B1A26;
+  --cs-on-code-surface: #F8FAFC;
+  --cs-code-toolbar: #0B1C30;
+}
+
+.theme-cyberpunk {
+  --cs-bg: #0B0D17;
+  --cs-on-bg: #E2F1FF;
+  --cs-surface: #14182B;
+  --cs-on-surface: #E2F1FF;
+  --cs-surface-container: #1C2340;
+  --cs-on-surface-container: #E2F1FF;
+  --cs-surface-variant: #1F2242;
+  --cs-on-surface-variant: #9EB5D6;
+  --cs-primary: #00E5FF;
+  --cs-on-primary: #04161D;
+  --cs-primary-container: #0C3A4A;
+  --cs-on-primary-container: #A5F5FF;
+  --cs-saffron: #FF2A85;
+  --cs-on-saffron: #FFFFFF;
+  --cs-saffron-deep: #B80F5B;
+  --cs-saffron-container: #381129;
+  --cs-on-saffron-container: #FF94C2;
+  --cs-emerald: #10B981;
+  --cs-on-emerald: #002113;
+  --cs-emerald-action: #00D992;
+  --cs-on-emerald-action: #032116;
+  --cs-emerald-container: #093326;
+  --cs-on-emerald-container: #7EF9CC;
+  --cs-ai-sky: #122038;
+  --cs-on-ai-sky: #E2F1FF;
+  --cs-ai-sky-border: #1F5B78;
+  --cs-outline: #3C4C78;
+  --cs-outline-variant: #253054;
+  --cs-error: #FF5D73;
+  --cs-on-error: #29030A;
+  --cs-error-container: #42111B;
+  --cs-on-error-container: #FFD0D6;
+  --cs-code-surface: #070A12;
+  --cs-on-code-surface: #E2F1FF;
+  --cs-code-toolbar: #0F1426;
+}
+
+@theme inline {
+  --color-background: var(--cs-bg);
+  --color-on-background: var(--cs-on-bg);
+  --color-surface: var(--cs-surface);
+  --color-on-surface: var(--cs-on-surface);
+  --color-surface-container: var(--cs-surface-container);
+  --color-on-surface-container: var(--cs-on-surface-container);
+  --color-surface-variant: var(--cs-surface-variant);
+  --color-on-surface-variant: var(--cs-on-surface-variant);
+  --color-primary: var(--cs-primary);
+  --color-on-primary: var(--cs-on-primary);
+  --color-primary-container: var(--cs-primary-container);
+  --color-on-primary-container: var(--cs-on-primary-container);
+  --color-saffron: var(--cs-saffron);
+  --color-on-saffron: var(--cs-on-saffron);
+  --color-saffron-deep: var(--cs-saffron-deep);
+  --color-saffron-container: var(--cs-saffron-container);
+  --color-on-saffron-container: var(--cs-on-saffron-container);
+  --color-emerald: var(--cs-emerald);
+  --color-on-emerald: var(--cs-on-emerald);
+  --color-emerald-action: var(--cs-emerald-action);
+  --color-on-emerald-action: var(--cs-on-emerald-action);
+  --color-emerald-container: var(--cs-emerald-container);
+  --color-on-emerald-container: var(--cs-on-emerald-container);
+  --color-ai-sky: var(--cs-ai-sky);
+  --color-on-ai-sky: var(--cs-on-ai-sky);
+  --color-ai-sky-border: var(--cs-ai-sky-border);
+  --color-outline: var(--cs-outline);
+  --color-outline-variant: var(--cs-outline-variant);
+  --color-error: var(--cs-error);
+  --color-on-error: var(--cs-on-error);
+  --color-error-container: var(--cs-error-container);
+  --color-on-error-container: var(--cs-on-error-container);
+  --color-code-surface: var(--cs-code-surface);
+  --color-on-code-surface: var(--cs-on-code-surface);
+  --color-code-toolbar: var(--cs-code-toolbar);
+
+  --color-cyber-bg: #0B0D17;
+  --color-on-cyber-bg: #E2F1FF;
+  --color-cyber-surface: #14182B;
+  --color-on-cyber-surface: #E2F1FF;
+  --color-cyber-cyan: #00E5FF;
+  --color-on-cyber-cyan: #04161D;
+  --color-cyber-pink: #FF2A85;
+  --color-on-cyber-pink: #FFFFFF;
+  --color-cyber-yellow: #FACC15;
+  --color-on-cyber-yellow: #1A1200;
+
+  --font-display: "Plus Jakarta Sans", system-ui, sans-serif;
+  --font-headline: "Plus Jakarta Sans", system-ui, sans-serif;
+  --font-title: "Noto Sans Devanagari", "Plus Jakarta Sans", sans-serif;
+  --font-body: "Plus Jakarta Sans", system-ui, sans-serif;
+  --font-label: "Plus Jakarta Sans", system-ui, sans-serif;
+  --font-code: "Geist Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+@layer base {
+  html,
+  body {
+    background-color: var(--cs-bg);
+    color: var(--cs-on-bg);
+    font-family: var(--font-body);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  button,
+  a,
+  input,
+  textarea {
+    transition-property: background-color, border-color, color, transform, opacity;
+    transition-duration: 150ms;
+    transition-timing-function: cubic-bezier(0.16, 1, 0.3, 1);
+  }
+}
+
+.cyber-grid-bg {
+  background-image:
+    linear-gradient(to right, rgba(0, 229, 255, 0.05) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(0, 229, 255, 0.05) 1px, transparent 1px);
+  background-size: 32px 32px;
+}
+
+.theme-cyberpunk body,
+.theme-cyberpunk .cs-shell {
+  background-image:
+    linear-gradient(to right, rgba(0, 229, 255, 0.045) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(0, 229, 255, 0.045) 1px, transparent 1px);
+  background-size: 36px 36px;
+}
+
+/* Smooth reduced motion respect */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* Clean custom scrollbars for code editors & chip strips */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}

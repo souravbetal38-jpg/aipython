@@ -1,0 +1,566 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CodeShala (कोडशाला) — Daily Contest, Leaderboard &amp; Feedback</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="f8d3dee6f591b8c9===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'background': '#F8FAFC',
+        'on-background': '#0B1C30',
+        'surface': '#FFFFFF',
+        'on-surface': '#0B1C30',
+        'surface-container': '#EAF1FF',
+        'on-surface-container': '#0B1C30',
+        'surface-variant': '#F2EFFF',
+        'on-surface-variant': '#38485D',
+        'primary': '#3730A3',
+        'on-primary': '#FFFFFF',
+        'primary-container': '#E2DFFF',
+        'on-primary-container': '#0F0069',
+        'saffron': '#F97316',
+        'on-saffron': '#341100',
+        'saffron-deep': '#C45600',
+        'on-saffron-deep': '#060606',
+        'saffron-container': '#FFEDE6',
+        'on-saffron-container': '#552100',
+        'emerald': '#10B981',
+        'on-emerald': '#002113',
+        'emerald-action': '#006C49',
+        'on-emerald-action': '#FFFFFF',
+        'emerald-container': '#BEFFDB',
+        'on-emerald-container': '#002113',
+        'ai-sky': '#EFF6FF',
+        'on-ai-sky': '#0B1C30',
+        'ai-sky-border': '#C3C0FF',
+        'outline': '#68788F',
+        'outline-variant': '#DCE3EC',
+        'error': '#BA1A1A',
+        'on-error': '#FFFFFF',
+        'error-container': '#FFDAD6',
+        'on-error-container': '#410002',
+        'code-surface': '#1B1A26',
+        'on-code-surface': '#F8FAFC',
+        'cyber-bg': '#0B0D17',
+        'on-cyber-bg': '#E2F1FF',
+        'cyber-surface': '#14182B',
+        'on-cyber-surface': '#E2F1FF',
+        'cyber-cyan': '#00E5FF',
+        'on-cyber-cyan': '#04161D',
+        'cyber-pink': '#FF2A85',
+        'on-cyber-pink': '#212121',
+        'cyber-yellow': '#FACC15',
+        'on-cyber-yellow': '#1A1200',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '10px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '24px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'display': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'headline': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'title': ['"Noto Sans Devanagari"', 'sans-serif'],
+        'body': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'label': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'code': ['"Geist Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.5px', fontWeight: '800' }],
+        'display-lg-mobile': ['28px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '800' }],
+        'headline-lg': ['24px', { lineHeight: '32px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'headline-md': ['20px', { lineHeight: '28px', letterSpacing: '-0.1px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '700' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '500' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '500' }],
+        'hindi-title': ['16px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '700' }],
+        'hindi-body': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '500' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '700' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'code-md': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'tap-feedback': '100ms',
+        'card-enter': '220ms',
+      },
+      transitionDelay: {
+        'tap-feedback': '0ms',
+        'card-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'tap-feedback': 'ease-out',
+        'card-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@500;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Geist+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-background text-on-background antialiased">
+  <div id="appShell" class="min-h-screen max-w-md mx-auto bg-background text-on-background flex flex-col pb-24">
+
+    <!-- Shared App Header -->
+    <header class="sticky top-0 z-20 bg-surface border-b border-outline-variant px-page-margin py-gutter-sm flex items-center justify-between gap-gutter-sm">
+      <div class="flex items-center gap-gutter-sm min-w-0">
+        <div class="w-10 h-10 rounded-md bg-primary text-on-primary flex items-center justify-center shrink-0">
+          <span class="material-symbols-outlined text-[22px]" aria-hidden="true" style="font-variation-settings: &#39;FILL&#39; 1;">emoji_events</span>
+        </div>
+        <div class="min-w-0">
+          <p data-design-text-token="title-md" class="font-headline text-title-md text-on-surface leading-tight truncate">Daily Arena</p>
+          <p data-design-text-token="label-sm" class="font-title text-label-sm text-on-surface-variant truncate">प्रतियोगिता • Ranks</p>
+        </div>
+      </div>
+
+      <div class="flex items-center gap-gutter-xs shrink-0">
+        <span class="px-gutter-sm py-gutter-xs rounded-full bg-saffron-container text-on-saffron-container font-label text-label-sm inline-flex items-center gap-gutter-xs tabular-nums">
+          <span class="material-symbols-outlined text-[16px] text-saffron-deep" aria-hidden="true" style="font-variation-settings: &#39;FILL&#39; 1;">local_fire_department</span>
+          <span data-design-text-token="label-sm">7</span>
+        </span>
+        <span class="px-gutter-sm py-gutter-xs rounded-full bg-primary-container text-on-primary-container font-label text-label-sm inline-flex items-center gap-gutter-xs tabular-nums">
+          <span class="material-symbols-outlined text-[16px] text-primary" aria-hidden="true" style="font-variation-settings: &#39;FILL&#39; 1;">star</span>
+          <span id="headerXp" data-design-text-token="label-sm">340</span>
+        </span>
+        <button id="langToggleBtn" type="button" onclick="cycleLang()" class="min-h-[36px] px-gutter-sm py-gutter-xs rounded-full bg-surface text-primary border border-outline-variant font-label text-label-sm inline-flex items-center gap-gutter-xs hover:bg-surface-container">
+          <span id="langLabel" data-design-text-token="label-sm">EN + हिं</span>
+        </button>
+      </div>
+    </header>
+
+    <main class="flex-1 px-page-margin pt-gutter-md flex flex-col gap-gutter-md">
+
+      <!-- Top 3-Way Tab Switcher: Contest | Leaderboard | Feedback -->
+      <div role="tablist" aria-label="Arena Sections" class="grid grid-cols-3 gap-gutter-xs bg-surface-container p-gutter-xs rounded-md">
+        <button role="tab" type="button" id="tabBtnContest" onclick="switchArenaTab(&#39;contest&#39;)" aria-selected="true" class="arena-tab min-h-[40px] rounded-sm bg-primary text-on-primary font-label text-label-sm px-gutter-xs">
+          <span data-design-text-token="label-sm">Contest</span>
+        </button>
+        <button role="tab" type="button" id="tabBtnBoard" onclick="switchArenaTab(&#39;board&#39;)" aria-selected="false" class="arena-tab min-h-[40px] rounded-sm text-on-surface-variant font-label text-label-sm px-gutter-xs hover:bg-surface">
+          <span data-design-text-token="label-sm">Leaderboard</span>
+        </button>
+        <button role="tab" type="button" id="tabBtnFeedback" onclick="switchArenaTab(&#39;feedback&#39;)" aria-selected="false" class="arena-tab min-h-[40px] rounded-sm text-on-surface-variant font-label text-label-sm px-gutter-xs hover:bg-surface">
+          <span data-design-text-token="label-sm">Feedback</span>
+        </button>
+      </div>
+
+      <!-- TAB 1: DAILY CHAMPIONSHIP CONTEST -->
+      <section id="panelContest" aria-label="Daily Championship Contest" class="flex flex-col gap-gutter-md">
+        <article class="bg-primary text-on-primary rounded-lg p-gutter-md flex flex-col gap-gutter-sm">
+          <div class="flex items-center justify-between gap-gutter-sm">
+            <span data-design-text-token="label-sm" class="inline-flex items-center gap-gutter-xs px-gutter-sm py-0.5 rounded-full bg-saffron text-on-saffron font-label text-label-sm">
+              <span class="material-symbols-outlined text-[15px]" aria-hidden="true" style="font-variation-settings: &#39;FILL&#39; 1;">bolt</span>
+              <span>Today&#39;s Championship</span>
+            </span>
+            <span id="contestTimer" data-design-text-token="label-sm" class="font-code text-label-sm text-primary-container tabular-nums">06:42:18</span>
+          </div>
+          <h1 data-design-text-token="headline-md" class="font-headline text-headline-md text-on-primary">
+            <span class="lang-en">Daily Python Battle</span>
+            <span class="lang-hi block font-title text-title-md text-primary-container">दैनिक कोडिंग प्रतियोगिता</span>
+          </h1>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-primary-container">
+            Compete with 1,240+ students today! Solve the challenge below to earn +50 XP and climb the Leaderboard.
+          </p>
+        </article>
+
+        <!-- Challenge Card -->
+        <div class="bg-ai-sky border border-ai-sky-border rounded-lg p-gutter-md flex flex-col gap-gutter-sm">
+          <div class="flex items-center justify-between gap-gutter-sm">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-primary">Day 12 Challenge • +50 XP</span>
+            <span data-design-text-token="label-sm" class="px-gutter-sm py-0.5 rounded-full bg-emerald-container text-on-emerald-container font-label text-label-sm">All Classes 5–8</span>
+          </div>
+          <p data-design-text-token="title-md" class="font-headline text-title-md text-on-ai-sky">
+            Print the sum of even numbers from 2 to 10 (2 + 4 + 6 + 8 + 10 = 30)
+          </p>
+          <p data-design-text-token="body-md" class="font-title text-hindi-body text-on-surface-variant">
+            2 से 10 तक की सम संख्याओं का जोड़ (30) प्रिंट करें।
+          </p>
+        </div>
+
+        <!-- Contest Code Editor -->
+        <div class="bg-code-surface text-on-code-surface rounded-lg overflow-hidden border border-outline">
+          <div class="px-gutter-md py-gutter-sm border-b border-outline/40 flex items-center justify-between">
+            <span data-design-text-token="label-sm" class="font-code text-label-sm text-primary-container">contest_entry.py</span>
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-emerald">Live Judging</span>
+          </div>
+          <div class="p-gutter-md">
+            <textarea id="contestCode" rows="5" aria-label="Contest Python Code" class="w-full bg-transparent border-0 p-0 font-code text-code-md text-on-code-surface focus:ring-0 resize-none">total = 0
+for n in range(2, 11, 2):
+  total += n
+print(&#34;Sum =&#34;, total)</textarea>
+          </div>
+        </div>
+
+        <button id="submitContestBtn" type="button" onclick="submitContestEntry()" class="w-full min-h-[48px] px-gutter-lg py-gutter-sm rounded-md bg-emerald-action text-on-emerald-action border-b-4 border-on-emerald font-label text-label-lg inline-flex items-center justify-center gap-gutter-sm">
+          <span class="material-symbols-outlined text-[20px]" aria-hidden="true" style="font-variation-settings: &#39;FILL&#39; 1;">emoji_events</span>
+          <span data-design-text-token="label-lg">Submit &amp; Win +50 XP / सबमिट करें</span>
+        </button>
+
+        <div id="contestResultBanner" hidden class="bg-emerald-container text-on-emerald-container border border-emerald rounded-lg p-gutter-md flex items-center justify-between gap-gutter-sm">
+          <div class="flex items-center gap-gutter-sm">
+            <span class="material-symbols-outlined text-[22px]" aria-hidden="true" style="font-variation-settings: &#39;FILL&#39; 1;">verified</span>
+            <div>
+              <p id="contestResultTitle" data-design-text-token="title-md" class="font-headline text-title-md">Output: Sum = 30 • +50 XP!</p>
+              <p data-design-text-token="label-sm" class="font-label text-label-sm">Your rank jumped on today&#39;s Leaderboard!</p>
+            </div>
+          </div>
+          <button type="button" onclick="switchArenaTab(&#39;board&#39;)" class="px-gutter-sm py-gutter-xs rounded-md bg-surface text-primary font-label text-label-sm shrink-0">View Rank</button>
+        </div>
+      </section>
+
+      <!-- TAB 2: DAILY LEADERBOARD -->
+      <section id="panelBoard" hidden aria-label="Student Leaderboard" class="flex flex-col gap-gutter-md">
+        <div class="flex items-center justify-between gap-gutter-sm">
+          <div>
+            <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-on-background">
+              <span class="lang-en">Today&#39;s Leaderboard</span><span class="lang-sep"> • </span><span class="lang-hi font-title">लीडरबोर्ड</span>
+            </h2>
+            <p data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-variant">Updated live every day • Top 3 win Gold Badges</p>
+          </div>
+          <span data-design-text-token="label-sm" class="px-gutter-sm py-0.5 rounded-full bg-saffron-container text-on-saffron-container font-label text-label-sm shrink-0">Daily</span>
+        </div>
+
+        <!-- Class 5-8 Leaderboard Filter Chips -->
+        <div class="flex items-center gap-gutter-xs overflow-x-auto pb-1">
+          <button type="button" onclick="filterBoard(&#39;all&#39;, this)" class="lb-chip min-h-[36px] px-gutter-md py-gutter-xs rounded-full bg-primary text-on-primary font-label text-label-sm shrink-0">All</button>
+          <button type="button" onclick="filterBoard(&#39;5&#39;, this)" class="lb-chip min-h-[36px] px-gutter-md py-gutter-xs rounded-full bg-surface text-on-surface border border-outline-variant font-label text-label-sm shrink-0">Class 5</button>
+          <button type="button" onclick="filterBoard(&#39;6&#39;, this)" class="lb-chip min-h-[36px] px-gutter-md py-gutter-xs rounded-full bg-surface text-on-surface border border-outline-variant font-label text-label-sm shrink-0">Class 6</button>
+          <button type="button" onclick="filterBoard(&#39;7&#39;, this)" class="lb-chip min-h-[36px] px-gutter-md py-gutter-xs rounded-full bg-surface text-on-surface border border-outline-variant font-label text-label-sm shrink-0">Class 7</button>
+          <button type="button" onclick="filterBoard(&#39;8&#39;, this)" class="lb-chip min-h-[36px] px-gutter-md py-gutter-xs rounded-full bg-surface text-on-surface border border-outline-variant font-label text-label-sm shrink-0">Class 8</button>
+        </div>
+
+        <!-- Top 3 Podium Cards -->
+        <div id="lbPodium" class="grid grid-cols-3 gap-gutter-xs">
+          <div class="bg-surface border border-outline-variant rounded-lg p-gutter-sm flex flex-col items-center text-center gap-1">
+            <span data-design-text-token="label-sm" class="px-gutter-sm py-0.5 rounded-full bg-surface-container text-on-surface-container font-label text-label-sm">#2</span>
+            <p data-design-text-token="title-md" class="font-headline text-title-md text-on-surface truncate w-full">Rohan</p>
+            <p data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-variant">Class 7</p>
+            <span data-design-text-token="label-sm" class="font-code text-label-sm text-primary tabular-nums">860 XP</span>
+          </div>
+          <div class="bg-saffron-container border-2 border-saffron rounded-lg p-gutter-sm flex flex-col items-center text-center gap-1">
+            <span data-design-text-token="label-sm" class="px-gutter-sm py-0.5 rounded-full bg-saffron text-on-saffron font-label text-label-sm">#1</span>
+            <p data-design-text-token="title-md" class="font-headline text-title-md text-on-saffron-container truncate w-full">Ananya</p>
+            <p data-design-text-token="label-sm" class="font-label text-label-sm text-on-saffron-container">Class 8</p>
+            <span data-design-text-token="label-sm" class="font-code text-label-sm text-on-saffron-container tabular-nums">920 XP</span>
+          </div>
+          <div class="bg-surface border border-outline-variant rounded-lg p-gutter-sm flex flex-col items-center text-center gap-1">
+            <span data-design-text-token="label-sm" class="px-gutter-sm py-0.5 rounded-full bg-surface-container text-on-surface-container font-label text-label-sm">#3</span>
+            <p data-design-text-token="title-md" class="font-headline text-title-md text-on-surface truncate w-full">Kabir</p>
+            <p data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-variant">Class 6</p>
+            <span data-design-text-token="label-sm" class="font-code text-label-sm text-primary tabular-nums">790 XP</span>
+          </div>
+        </div>
+
+        <!-- Full Rankings List -->
+        <div class="bg-surface border border-outline-variant rounded-lg divide-y divide-outline-variant">
+          <div data-cls="8" class="lb-row p-gutter-md flex items-center justify-between gap-gutter-sm">
+            <div class="flex items-center gap-gutter-sm min-w-0">
+              <span data-design-text-token="label-lg" class="lb-rank w-7 text-center font-code text-label-lg text-on-surface-variant">#1</span>
+              <div class="min-w-0">
+                <p data-design-text-token="title-md" class="font-headline text-title-md text-on-surface truncate">Ananya Singh</p>
+                <p data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-variant">Class 8 • 14-day streak</p>
+              </div>
+            </div>
+            <span data-design-text-token="label-lg" class="font-code text-label-lg text-primary tabular-nums shrink-0">920 XP</span>
+          </div>
+
+          <div data-cls="7" class="lb-row p-gutter-md flex items-center justify-between gap-gutter-sm">
+            <div class="flex items-center gap-gutter-sm min-w-0">
+              <span data-design-text-token="label-lg" class="lb-rank w-7 text-center font-code text-label-lg text-on-surface-variant">#2</span>
+              <div class="min-w-0">
+                <p data-design-text-token="title-md" class="font-headline text-title-md text-on-surface truncate">Rohan Gupta</p>
+                <p data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-variant">Class 7 • 12-day streak</p>
+              </div>
+            </div>
+            <span data-design-text-token="label-lg" class="font-code text-label-lg text-primary tabular-nums shrink-0">860 XP</span>
+          </div>
+
+          <div data-cls="6" class="lb-row p-gutter-md flex items-center justify-between gap-gutter-sm">
+            <div class="flex items-center gap-gutter-sm min-w-0">
+              <span data-design-text-token="label-lg" class="lb-rank w-7 text-center font-code text-label-lg text-on-surface-variant">#3</span>
+              <div class="min-w-0">
+                <p data-design-text-token="title-md" class="font-headline text-title-md text-on-surface truncate">Kabir Mehta</p>
+                <p data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-variant">Class 6 • 10-day streak</p>
+              </div>
+            </div>
+            <span data-design-text-token="label-lg" class="font-code text-label-lg text-primary tabular-nums shrink-0">790 XP</span>
+          </div>
+
+          <div data-cls="7" class="lb-row p-gutter-md flex items-center justify-between gap-gutter-sm">
+            <div class="flex items-center gap-gutter-sm min-w-0">
+              <span data-design-text-token="label-lg" class="lb-rank w-7 text-center font-code text-label-lg text-on-surface-variant">#4</span>
+              <div class="min-w-0">
+                <p data-design-text-token="title-md" class="font-headline text-title-md text-on-surface truncate">Priya Verma</p>
+                <p data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-variant">Class 7 • 9-day streak</p>
+              </div>
+            </div>
+            <span data-design-text-token="label-lg" class="font-code text-label-lg text-primary tabular-nums shrink-0">540 XP</span>
+          </div>
+
+          <div id="userRankRow" data-cls="6" class="lb-row p-gutter-md bg-primary-container/60 flex items-center justify-between gap-gutter-sm">
+            <div class="flex items-center gap-gutter-sm min-w-0">
+              <span id="userRankNum" data-design-text-token="label-lg" class="lb-rank w-7 text-center font-code text-label-lg text-primary">#5</span>
+              <div class="min-w-0">
+                <p id="userRankName" data-design-text-token="title-md" class="font-headline text-title-md text-on-primary-container truncate">You (Aarav)</p>
+                <p id="userRankMeta" data-design-text-token="label-sm" class="font-label text-label-sm text-on-primary-container">Class 6 • 7-day streak</p>
+              </div>
+            </div>
+            <span id="userRankXp" data-design-text-token="label-lg" class="font-code text-label-lg text-primary tabular-nums shrink-0">340 XP</span>
+          </div>
+
+          <div data-cls="5" class="lb-row p-gutter-md flex items-center justify-between gap-gutter-sm">
+            <div class="flex items-center gap-gutter-sm min-w-0">
+              <span data-design-text-token="label-lg" class="lb-rank w-7 text-center font-code text-label-lg text-on-surface-variant">#6</span>
+              <div class="min-w-0">
+                <p data-design-text-token="title-md" class="font-headline text-title-md text-on-surface truncate">Meera Patel</p>
+                <p data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-variant">Class 5 • 4-day streak</p>
+              </div>
+            </div>
+            <span data-design-text-token="label-lg" class="font-code text-label-lg text-primary tabular-nums shrink-0">310 XP</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- TAB 3: DIRECT FEEDBACK TO souravbetalgod@gmail.com -->
+      <section id="panelFeedback" hidden aria-label="Send Feedback" class="flex flex-col gap-gutter-md">
+        <div class="bg-ai-sky border border-ai-sky-border rounded-lg p-gutter-md flex flex-col gap-gutter-xs">
+          <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-on-ai-sky">
+            <span class="lang-en">Send Feedback</span><span class="lang-sep"> • </span><span class="lang-hi font-title">सुझाव भेजें</span>
+          </h2>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">
+            Your message goes directly to <strong class="text-primary">souravbetalgod@gmail.com</strong>. Tell us what examples or games you want next!
+          </p>
+        </div>
+
+        <div class="bg-surface border border-outline-variant rounded-lg p-gutter-md flex flex-col gap-gutter-md">
+          <div class="flex flex-col gap-gutter-xs">
+            <span data-design-text-token="label-lg" class="font-label text-label-lg text-on-surface">Topic / विषय</span>
+            <div class="flex items-center gap-gutter-xs flex-wrap">
+              <button type="button" onclick="pickFbTopic(&#39;New Example&#39;, this)" class="fb-chip min-h-[36px] px-gutter-sm py-gutter-xs rounded-full bg-primary text-on-primary font-label text-label-sm">New Example</button>
+              <button type="button" onclick="pickFbTopic(&#39;Contest Idea&#39;, this)" class="fb-chip min-h-[36px] px-gutter-sm py-gutter-xs rounded-full bg-surface-container text-on-surface-container border border-outline-variant font-label text-label-sm">Contest Idea</button>
+              <button type="button" onclick="pickFbTopic(&#39;Bug Report&#39;, this)" class="fb-chip min-h-[36px] px-gutter-sm py-gutter-xs rounded-full bg-surface-container text-on-surface-container border border-outline-variant font-label text-label-sm">Bug Report</button>
+              <button type="button" onclick="pickFbTopic(&#39;Other&#39;, this)" class="fb-chip min-h-[36px] px-gutter-sm py-gutter-xs rounded-full bg-surface-container text-on-surface-container border border-outline-variant font-label text-label-sm">Other</button>
+            </div>
+          </div>
+
+          <label class="flex flex-col gap-gutter-xs">
+            <span data-design-text-token="label-lg" class="font-label text-label-lg text-on-surface">Your Message / आपका संदेश</span>
+            <textarea id="fbMessage" rows="4" oninput="updateMailtoLink()" placeholder="Write your suggestion or feedback here..." class="w-full px-gutter-md py-gutter-sm rounded-md bg-background text-on-background border border-outline-variant font-body text-body-md focus:border-primary focus:ring-1 focus:ring-primary"></textarea>
+          </label>
+
+          <a id="mailtoFeedbackBtn" href="mailto:souravbetalgod@gmail.com?subject=CodeShala%20Feedback%20(New%20Example)" onclick="markFeedbackSent()" class="w-full min-h-[48px] px-gutter-lg py-gutter-sm rounded-md bg-primary text-on-primary border-b-4 border-on-primary-container font-label text-label-lg inline-flex items-center justify-center gap-gutter-sm">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">mail</span>
+            <span data-design-text-token="label-lg">Email souravbetalgod@gmail.com</span>
+          </a>
+
+          <div id="fbSentToast" hidden class="bg-emerald-container text-on-emerald-container border border-emerald rounded-md p-gutter-sm flex items-center gap-gutter-sm">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true" style="font-variation-settings: &#39;FILL&#39; 1;">check_circle</span>
+            <p data-design-text-token="label-sm" class="font-label text-label-sm">Opening your mail app to send to souravbetalgod@gmail.com!</p>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Shared 5-Tab Bottom Navigation Bar -->
+    <nav aria-label="Primary Navigation" class="fixed bottom-0 left-0 right-0 max-w-md mx-auto z-30 bg-surface border-t border-outline-variant px-gutter-xs py-gutter-xs grid grid-cols-5 gap-gutter-xs">
+      <a href="../home-journey/HomeJourney.html" class="min-h-[52px] rounded-md text-on-surface-variant hover:bg-surface-container flex flex-col items-center justify-center gap-0.5 py-gutter-xs">
+        <span class="material-symbols-outlined text-[20px]" aria-hidden="true">school</span>
+        <span data-design-text-token="label-sm" class="font-label text-label-sm text-center leading-tight"><span class="block">Learn</span><span class="block font-title">सीखें</span></span>
+      </a>
+      <a href="../free-code-space/FreeCodeSpace.html" class="min-h-[52px] rounded-md text-on-surface-variant hover:bg-surface-container flex flex-col items-center justify-center gap-0.5 py-gutter-xs">
+        <span class="material-symbols-outlined text-[20px]" aria-hidden="true">code</span>
+        <span data-design-text-token="label-sm" class="font-label text-label-sm text-center leading-tight"><span class="block">Code</span><span class="block font-title">अभ्यास</span></span>
+      </a>
+      <a href="../arena/Arena.html" aria-current="page" class="min-h-[52px] rounded-md bg-primary-container text-on-primary-container flex flex-col items-center justify-center gap-0.5 py-gutter-xs">
+        <span class="material-symbols-outlined text-[20px]" aria-hidden="true" style="font-variation-settings: &#39;FILL&#39; 1;">emoji_events</span>
+        <span data-design-text-token="label-sm" class="font-label text-label-sm text-center leading-tight"><span class="block">Contest</span><span class="block font-title">रैंक</span></span>
+      </a>
+      <a href="../pro-projects/ProProjects.html" class="min-h-[52px] rounded-md text-on-surface-variant hover:bg-surface-container flex flex-col items-center justify-center gap-0.5 py-gutter-xs">
+        <span class="material-symbols-outlined text-[20px]" aria-hidden="true">stadia_controller</span>
+        <span data-design-text-token="label-sm" class="font-label text-label-sm text-center leading-tight"><span class="block">Projects</span><span class="block font-title">पैक</span></span>
+      </a>
+      <a href="../settings/Settings.html" class="min-h-[52px] rounded-md text-on-surface-variant hover:bg-surface-container flex flex-col items-center justify-center gap-0.5 py-gutter-xs">
+        <span class="material-symbols-outlined text-[20px]" aria-hidden="true">settings</span>
+        <span data-design-text-token="label-sm" class="font-label text-label-sm text-center leading-tight"><span class="block">Settings</span><span class="block font-title">सेटिंग</span></span>
+      </a>
+    </nav>
+  </div>
+
+  <script>
+    var currentXp = 340;
+    var fbTopic = 'New Example';
+
+    function switchArenaTab(tab) {
+      var panels = { contest: 'panelContest', board: 'panelBoard', feedback: 'panelFeedback' };
+      var btns = { contest: 'tabBtnContest', board: 'tabBtnBoard', feedback: 'tabBtnFeedback' };
+      Object.keys(panels).forEach(function(k) {
+        document.getElementById(panels[k]).hidden = (k !== tab);
+        var b = document.getElementById(btns[k]);
+        b.setAttribute('aria-selected', k === tab ? 'true' : 'false');
+        if (k === tab) {
+          b.classList.add('bg-primary', 'text-on-primary');
+          b.classList.remove('text-on-surface-variant');
+        } else {
+          b.classList.remove('bg-primary', 'text-on-primary');
+          b.classList.add('text-on-surface-variant');
+        }
+      });
+    }
+
+    function submitContestEntry() {
+      var code = document.getElementById('contestCode').value;
+      var btn = document.getElementById('submitContestBtn');
+      var banner = document.getElementById('contestResultBanner');
+      if (code.indexOf('30') !== -1 || code.indexOf('range') !== -1 || code.indexOf('total') !== -1) {
+        if (!btn.disabled) {
+          currentXp += 50;
+          document.getElementById('headerXp').textContent = String(currentXp);
+          document.getElementById('userRankXp').textContent = currentXp + ' XP';
+          try { localStorage.setItem('codeshala_xp', String(currentXp)); } catch (e) {}
+          sortAndRankBoard();
+        }
+        btn.disabled = true;
+        btn.classList.add('opacity-70');
+        banner.hidden = false;
+      }
+    }
+
+    function pickFbTopic(topic, btn) {
+      fbTopic = topic;
+      document.querySelectorAll('.fb-chip').forEach(function(c) {
+        c.classList.remove('bg-primary', 'text-on-primary');
+        c.classList.add('bg-surface-container', 'text-on-surface-container', 'border', 'border-outline-variant');
+      });
+      btn.classList.add('bg-primary', 'text-on-primary');
+      btn.classList.remove('bg-surface-container', 'text-on-surface-container', 'border', 'border-outline-variant');
+      updateMailtoLink();
+    }
+
+    function updateMailtoLink() {
+      var msg = document.getElementById('fbMessage').value.trim();
+      var name = 'Student';
+      var cls = '6';
+      try {
+        name = localStorage.getItem('codeshala_student') || 'Student';
+        cls = localStorage.getItem('codeshala_class') || '6';
+      } catch (e) {}
+      var subject = encodeURIComponent('CodeShala Feedback (' + fbTopic + ') - ' + name + ' (Class ' + cls + ')');
+      var body = encodeURIComponent(msg || 'Hi Sourav, here is my feedback for CodeShala:');
+      document.getElementById('mailtoFeedbackBtn').href = 'mailto:souravbetalgod@gmail.com?subject=' + subject + '&body=' + body;
+    }
+
+    function markFeedbackSent() {
+      updateMailtoLink();
+      document.getElementById('fbSentToast').hidden = false;
+    }
+
+    var langModes = ['both', 'en', 'hi'];
+    var langNames = { both: 'EN + हिं', en: 'English', hi: 'हिंदी' };
+    var currentIdx = 0;
+    function applyLangMode(mode) {
+      document.getElementById('langLabel').textContent = langNames[mode];
+      document.querySelectorAll('.lang-en').forEach(function(el) { el.hidden = (mode === 'hi'); });
+      document.querySelectorAll('.lang-hi').forEach(function(el) { el.hidden = (mode === 'en'); });
+      document.querySelectorAll('.lang-sep').forEach(function(el) { el.hidden = (mode !== 'both'); });
+    }
+    function cycleLang() {
+      currentIdx = (currentIdx + 1) % langModes.length;
+      var mode = langModes[currentIdx];
+      applyLangMode(mode);
+      try { localStorage.setItem('codeshala_lang', mode); } catch (e) {}
+    }
+
+    var activeBoardClass = 'all';
+    function filterBoard(cls, btn) {
+      activeBoardClass = cls;
+      if (btn) {
+        document.querySelectorAll('.lb-chip').forEach(function(c) {
+          c.classList.remove('bg-primary', 'text-on-primary');
+          c.classList.add('bg-surface', 'text-on-surface', 'border', 'border-outline-variant');
+        });
+        btn.classList.add('bg-primary', 'text-on-primary');
+        btn.classList.remove('bg-surface', 'text-on-surface', 'border', 'border-outline-variant');
+      }
+      var rank = 1;
+      document.querySelectorAll('.lb-row').forEach(function(row) {
+        var show = (cls === 'all' || row.getAttribute('data-cls') === cls);
+        row.hidden = !show;
+        if (show) {
+          row.querySelector('.lb-rank').textContent = '#' + rank;
+          rank++;
+        }
+      });
+    }
+
+    function sortAndRankBoard() {
+      var list = document.querySelector('#panel-board .divide-y');
+      if (!list) return;
+      var rows = Array.prototype.slice.call(list.querySelectorAll('.lb-row'));
+      rows.sort(function(a, b) {
+        var ax = a.id === 'userRankRow' ? currentXp : parseInt((a.lastElementChild.textContent || '0'), 10);
+        var bx = b.id === 'userRankRow' ? currentXp : parseInt((b.lastElementChild.textContent || '0'), 10);
+        return bx - ax;
+      });
+      rows.forEach(function(r) { list.appendChild(r); });
+      filterBoard(activeBoardClass, null);
+    }
+
+    try {
+      var savedName = localStorage.getItem('codeshala_student');
+      var savedClass = localStorage.getItem('codeshala_class') || '6';
+      if (savedName) {
+        document.getElementById('userRankName').textContent = 'You (' + savedName.split(' ')[0] + ')';
+      }
+      document.getElementById('userRankMeta').textContent = 'Class ' + savedClass + ' • 7-day streak';
+      document.getElementById('userRankRow').setAttribute('data-cls', savedClass);
+      var savedXp = localStorage.getItem('codeshala_xp');
+      if (savedXp) {
+        currentXp = Number(savedXp) || 340;
+        document.getElementById('headerXp').textContent = String(currentXp);
+        document.getElementById('userRankXp').textContent = currentXp + ' XP';
+      }
+      sortAndRankBoard();
+      var savedLang = localStorage.getItem('codeshala_lang');
+      if (savedLang && langModes.indexOf(savedLang) !== -1) {
+        currentIdx = langModes.indexOf(savedLang);
+        applyLangMode(savedLang);
+      }
+      if (localStorage.getItem('codeshala_theme') === 'cyberpunk') {
+        var s = document.getElementById('appShell');
+        s.classList.remove('bg-background', 'text-on-background');
+        s.classList.add('bg-cyber-bg', 'text-on-cyber-bg');
+      }
+      if (window.location.search.indexOf('tab=feedback') !== -1) {
+        switchArenaTab('feedback');
+      } else if (window.location.search.indexOf('tab=board') !== -1) {
+        switchArenaTab('board');
+      }
+    } catch (e) {}
+    updateMailtoLink();
+  </script>
+
+
+</body></html>
